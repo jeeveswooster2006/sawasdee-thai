@@ -1,5 +1,8 @@
 # Rules for this project (Nong Chang & Family)
 
+## App feature freeze (Paul, 29 Nov 2026)
+- "I'm not improving the app anymore until more people start using it or feedback asks for something." Don't suggest or build new app features. Exceptions: fixing something broken, and changes asked for in user feedback. Focus on getting families to find the app (YouTube, TikTok, Facebook/Instagram, Reddit, community groups). Check new feedback and sign-ups when asked how the app is doing.
+
 ## All five languages are equal in posts (Paul, 14 Nov 2026; replaces the 10 Nov "lead with Thai families" rule for posts)
 - Facebook, Instagram and community posts mention all five languages (Thai, French, Spanish, Italian, English) equally. Thai is not the main focus; they are all equally important. Only a language-specific group or page gets its own language first (see "Social media and community messages").
 - Background: the 10 Nov growth audit found 35 of 36 learners chose Thai, so posters and the front page were made Thai-first (front page: Nong Chang biggest; A4 poster: Thai first). Those stay as they are unless Paul asks; new posts follow the equal rule.
