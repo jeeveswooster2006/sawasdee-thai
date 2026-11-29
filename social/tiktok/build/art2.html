@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Mitr;font-weight:600;src:url(mitr-latin-600-normal.woff2)}
+@font-face{font-family:Mitr;font-weight:500;src:url(mitr-latin-500-normal.woff2)}
+*{margin:0;box-sizing:border-box}body{background:#EEF5F0;font-family:Mitr}
+#bg{width:1600px;height:900px;position:relative;background:radial-gradient(ellipse at 50% 40%,#fff 0%,#EEF5F0 70%);overflow:hidden}
+.trim{position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,transparent 0 9px,#007767 9px 19px,transparent 19px 33px,#E0507A 33px 43px,transparent 43px 57px,#F2A024 57px 67px,transparent 67px 72px);-webkit-mask:radial-gradient(circle 6px at center,#000 98%,transparent);}
+.dots{position:absolute;left:0;right:0;height:14px;display:flex;justify-content:space-between;padding:0 6px}
+.dots i{width:12px;height:12px;border-radius:50%}
+h1{position:absolute;top:92px;width:100%;text-align:center;font-weight:600;font-size:58px;color:#123B37;letter-spacing:-.5px}
+.cards{position:absolute;top:185px;left:0;right:0;display:flex;justify-content:center;gap:26px}
+.card{width:284px;height:505px;border-radius:30px;background-size:cover;background-position:center;border:7px solid #F3E2B0;box-shadow:0 14px 30px rgba(18,59,55,.25);position:relative}
+.pill{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#fff;color:#123B37;font-weight:600;font-size:26px;padding:6px 22px;border-radius:999px;box-shadow:0 4px 10px rgba(0,0,0,.18);white-space:nowrap}
+.foot{position:absolute;top:730px;width:100%;text-align:center;font-weight:500;font-size:36px;color:#F2A024}
+.foot b{color:#007767;font-weight:600}
+#av{width:800px;height:800px;position:relative;background:radial-gradient(circle at 50% 45%,#fff 0%,#EEF5F0 75%);margin-top:20px}
+.c{position:absolute;width:300px;height:300px;border-radius:50%;border:9px solid #F3E2B0;background-repeat:no-repeat;box-shadow:0 10px 22px rgba(18,59,55,.25)}
+</style></head><body>
+<div id="bg">
+ <div class="dots" style="top:52px"></div>
+ <h1>Learn a language together as a family</h1>
+ <div class="cards">
+  <div class="card" style="background-image:url(yr/nc.png)"><span class="pill">Thai</span></div>
+  <div class="card" style="background-image:url(yr/co.png)"><span class="pill">French</span></div>
+  <div class="card" style="background-image:url(yr/to.png)"><span class="pill">Spanish</span></div>
+  <div class="card" style="background-image:url(yr/lu.png)"><span class="pill">Italian</span></div>
+  <div class="card" style="background-image:url(yr/le_final.png)"><span class="pill">English</span></div>
+ </div>
+ <div class="foot">Free · no ads · <b>nongchang.co.uk</b></div>
+ <div class="dots" style="top:812px"></div>
+</div>
+<div id="av"></div>
+<script>
+const pal=['#007767','#E0507A','#F2A024'];
+document.querySelectorAll('.dots').forEach(d=>{for(let i=0;i<70;i++){const e=document.createElement('i');e.style.background=pal[i%3];d.appendChild(e)}});
+const d=282; // inner diameter
+const M=[['yr/nc.png',6,466,680,400,205],['yr/co.png',10,505,680,595,345],['yr/to.png',21,458,640,525,580],['yr/lu.png',141,554,620,275,580],['yr/le_final.png',63,486,660,205,345]];
+const av=document.getElementById('av');
+for(const [f,x,y,w,cx,cy] of M){const s=d/w;const e=document.createElement('div');e.className='c';
+ e.style.left=(cx-150)+'px';e.style.top=(cy-150)+'px';e.style.backgroundImage=`url(${f})`;
+ e.style.backgroundSize=`${768*s}px ${1376*s}px`;e.style.backgroundPosition=`${-x*s}px ${-y*s}px`;av.appendChild(e)}
+</script></body></html>
