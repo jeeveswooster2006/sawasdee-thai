@@ -205,6 +205,9 @@ Not started. Only pick these up when Paul asks.
 - Record one word or sentence per generation (no batch splitting); see `tools/audio/README.md`.
 - **Before ANY ElevenLabs generation, ask Paul for his current credit balance and say the cost (Paul, 13 Nov 2026).** The connector can't read the balance. Use ONE take per line (`generations_count: 1`) unless Paul asks for more; two takes doubles the cost. On 13 Nov the Loy Krathong voice lines cost about 600 credits (two takes each) when Paul had said only 461 were left; the last takes finished after the balance ran out, so they may have gone into overage.
 
+## Higgsfield (connected 29 Nov 2026)
+- Claude connector connected 29 Nov; FREE plan, 10 credits. Prices quoted 29 Nov: Nano Banana 2 picture (1k, 9:16) 1.5 credits; Seedance 2.5 video 5 s 720p no audio 35 credits (too much for the free plan). Good use of the free credits: a few 3D mascot stills (e.g. the year-round TikTok avatar/background, 26 Dec). Ask Paul before spending, as with ElevenLabs; limb rule applies.
+
 ## Email (set up 2 Nov 2026)
 - News emails go through **Resend** (Claude connector) from `Nong Chang & Family <hello@news.nongchang.co.uk>`, replies to `info@nongchang.co.uk` (Fasthosts mailbox). Domain `news.nongchang.co.uk` is verified (EU region, no open/click tracking).
 - DNS is at **Cloudflare**; the Cloudflare connector can edit records. Root mail (MX/SPF) stays with Fasthosts; don't touch it.
