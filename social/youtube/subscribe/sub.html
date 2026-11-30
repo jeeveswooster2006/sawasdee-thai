@@ -1,0 +1,69 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Mitr;font-weight:600;src:url(mitr-latin-600-normal.woff2)}
+html,body{margin:0;background:transparent}
+#stage{position:relative;width:900px;height:240px;overflow:visible}
+#bar{position:absolute;left:30px;top:40px;display:flex;align-items:center;gap:22px;padding:20px 26px;border-radius:999px;
+ background:rgba(255,255,255,.96);box-shadow:0 10px 30px rgba(18,59,55,.28),0 0 0 5px #F2A024;transform-origin:50% 50%}
+.btn{display:flex;align-items:center;gap:14px;height:96px;border-radius:999px;padding:0 30px;font-family:Mitr;font-weight:600;font-size:46px;color:#123B37}
+#like{background:#EEF5F0}
+#sub{background:#E0302A;color:#fff;letter-spacing:.5px;width:330px;justify-content:center;padding:0}
+#sub.done{background:#D3D8D6;color:#4F6B66}
+#bell{width:96px;height:96px;border-radius:50%;background:#EEF5F0;display:flex;align-items:center;justify-content:center}
+.emo{font-family:'Noto Color Emoji';font-size:52px;line-height:1;display:inline-block}
+#tap{position:absolute;font-family:'Noto Color Emoji';font-size:70px;line-height:1}
+.ring{position:absolute;border:6px solid #F2A024;border-radius:50%;opacity:0}
+</style></head><body>
+<div id="stage">
+ <div id="bar">
+  <div class="btn" id="like"><span class="emo" id="thumb">👍</span><span>Like</span></div>
+  <div class="btn" id="sub"><span id="subt">Subscribe</span></div>
+  <div id="bell"><span class="emo" id="bellE">🔔</span></div>
+ </div>
+ <div class="ring" id="ring"></div>
+ <div id="tap">👆</div>
+</div>
+<script>
+const ease=t=>1-Math.pow(1-t,3);
+const back=t=>{const c=1.9;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)};
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+function centre(el){const r=el.getBoundingClientRect(),s=document.getElementById('stage').getBoundingClientRect();return[r.left-s.left+r.width/2,r.top-s.top+r.height/2]}
+// total 4.2 s: in 0-0.35, like tap 0.7, sub tap 1.35, bell tap 2.0, hold, out 3.8-4.2
+window.frame=function(t){
+ const bar=document.getElementById('bar'),tap=document.getElementById('tap'),ring=document.getElementById('ring');
+ let s=t<0.35?back(cl(t/0.35)):1, o=t<0.35?cl(t/0.2):1;
+ if(t>3.8){const k=cl((t-3.8)/0.4);s=1-0.3*ease(k);o=1-ease(k)}
+ bar.style.transform=`scale(${s})`;bar.style.opacity=o;
+ const like=document.getElementById('like'),sub=document.getElementById('sub'),bell=document.getElementById('bell');
+ // like pressed
+ const thumb=document.getElementById('thumb');
+ const lp=t>0.7?Math.sin(cl((t-0.7)/0.35)*Math.PI):0;
+ thumb.style.transform=`scale(${1+0.45*lp}) rotate(${-18*lp}deg)`;
+ like.style.background=t>0.75?'#D3EFE7':'#EEF5F0';
+ // subscribe pressed
+ const sp=t>1.35?Math.sin(cl((t-1.35)/0.25)*Math.PI):0;
+ sub.style.transform=`scale(${1-0.1*sp})`;
+ if(t>1.45){sub.classList.add('done');document.getElementById('subt').textContent='Subscribed ✓'}else{sub.classList.remove('done');document.getElementById('subt').textContent='Subscribe'}
+ // bell ring
+ const bk=t>2.0?cl((t-2.0)/0.9):0;
+ document.getElementById('bellE').style.transform=`rotate(${bk>0&&bk<1?28*Math.sin(bk*Math.PI*6)*(1-bk):0}deg)`;
+ bell.style.background=t>2.05?'#F6E3B4':'#EEF5F0';
+ // tapping finger path
+ const pts=[[0.45,null],[0.7,like],[1.35,sub],[2.0,bell]];
+ const targets=pts.map(p=>p[1]?(()=>{const [x,y]=centre(p[1]);return[x+10,y+30]})():[centre(like)[0]-60,220]);
+ let px,py;
+ const keys=[0.45,0.7,1.35,2.0];
+ if(t<keys[0]){[px,py]=targets[0]}
+ else if(t>=keys[3]){[px,py]=targets[3]}
+ else{for(let i=0;i<3;i++){if(t>=keys[i]&&t<keys[i+1]){const k=ease(cl((t-keys[i])/(keys[i+1]-keys[i]-0.12)));px=targets[i][0]+(targets[i+1][0]-targets[i][0])*k;py=targets[i][1]+(targets[i+1][1]-targets[i][1])*k}}}
+ const press=[0.7,1.35,2.0].some(k=>t>k-0.05&&t<k+0.12);
+ let to=t<0.4?0:(t<0.55?(t-0.4)/0.15:1);if(t>2.4)to=1-cl((t-2.4)/0.3);to*=o;
+ tap.style.opacity=to;tap.style.left=(px-30)+'px';tap.style.top=(py-14)+'px';tap.style.transform=`scale(${press?0.85:1})`;
+ // ring at each tap
+ let ro=0,rr=0,c=null;
+ for(const [k,el] of [[0.7,like],[1.35,sub],[2.0,bell]]){if(t>=k&&t<k+0.4){const q=(t-k)/0.4;ro=1-q;rr=30+70*q;c=centre(el)}}
+ if(c){ring.style.opacity=ro*o;ring.style.width=ring.style.height=(2*rr)+'px';ring.style.left=(c[0]-rr-6)+'px';ring.style.top=(c[1]-rr-6)+'px'}else ring.style.opacity=0;
+};
+frame(0);
+</script></body></html>
