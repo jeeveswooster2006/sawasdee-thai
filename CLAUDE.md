@@ -72,7 +72,7 @@ Tick items off here (move to the right section's notes) as they're done; add new
 - **Always include a link to the app** (use the tracked short link for the place: /rd Reddit, /fb Facebook, /ig Instagram, /em email, /in invites) **and a picture of all five mascots** (sawasdee-family `public/share/nongchang-share-5.png`, live at nongchang.co.uk/share/nongchang-share-5.png). Where a picture can't be attached (e.g. Reddit modmail), link to it.
 
 ## What works on social (Paul, 24 Nov 2026)
-- The Loy Krathong Reel (animated mascot clips + a real festival story) passed 1,300 Instagram views, far above any picture card. Paul: "I think the animation really helped". Lean on animated mascot Reels (real moments, festivals, natural animal actions) over static cards; plan January as mostly Reels. Keep the end-card "Link in bio" line on every Reel.
+- The Loy Krathong Reel (animated mascot clips + a real festival story) passed 1,300 Instagram views, far above any picture card. Paul: "I think the animation really helped". Lean on animated mascot Reels (real moments, festivals, natural animal actions) over static cards; plan January as mostly Reels. Keep the end-card "Link in bio" line on every Reel. 30 Nov: the Loy Krathong Reel reached 1,943 views (Paul), still our best by far, but no sign-ups came from Instagram/Facebook links (only 1 sign-up since 23 Nov, no source).
 
 ## Special occasions plan (Paul, 24 Nov 2026: "get something in place for each of them"; be clever with credits)
 - One animated mascot Reel per big occasion (natural actions, nothing held, limb rule), cheap code Shorts for small ones. Every Reel gets the "Link in bio" end-card line; YouTube copies without it.
