@@ -95,6 +95,9 @@ SPEC["family-words"] = dict(segs=segs3(["th-kids", "fr-colours", "es-colours", "
 
 def run(cmd): subprocess.run(cmd, check=True)
 def dur(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout)
+AL = "/tmp/claude-0/-home-user/e3a27352-eabf-5796-b70f-fdffad55ed6a/scratchpad/orig/social/youtube/alike/"
+def alike(f, last=False): return None if last else round(dur(AL + f) - 4.8, 3)
+
 def build(key):
     s = SPEC[key]; d = f"out-{key}"; os.makedirs(d, exist_ok=True)
     run(["node", "shot2.cjs", "panels2.html", "1920", "1080", f"{d}/panels.png", json.dumps(s["panel"])])
@@ -120,4 +123,13 @@ def build(key):
     for f in os.listdir(d):
         if re.fullmatch(r"s\d\d\.mp4", f): os.remove(f"{d}/{f}")
     print(key, round(t, 1), "s", os.path.getsize(f"{d}/{key}-long.mp4") // 1_000_000, "MB")
+SPEC["sounds-alike"] = dict(segs=[
+    (AL + "sounds-alike-pero-perro-torito.mp4", alike("sounds-alike-pero-perro-torito.mp4"), "Spanish: pero or perro? (Torito)"),
+    (AL + "sounds-alike-cane-carne-lupo.mp4", alike("sounds-alike-cane-carne-lupo.mp4"), "Italian: cane or carne? (Lupo)"),
+    (AL + "sounds-alike-poisson-poison-coco.mp4", alike("sounds-alike-poisson-poison-coco.mp4"), "French: poisson or poison? (Coco)"),
+    (AL + "sounds-alike-ship-sheep-leo.mp4", alike("sounds-alike-ship-sheep-leo.mp4"), "English: ship or sheep? (Leo)"),
+    (AL + "sounds-alike-maa-horse-dog-nong-chang.mp4", None, "Thai: ม้า or หมา? (Nong Chang)")],
+    panel=dict(flag="👂", h1="Sounds alike!<br><span>5 word pairs that trip you up</span>", sub="Listen closely: one small sound changes everything",
+               langs="Spanish · Italian · French<br>English · Thai", rt="Learn a language together as a family", friends=False),
+    thumb=dict(h1="Sounds alike! 👂", h2="Dog or but? Fish or poison? Horse or dog?"))
 for k in sys.argv[1:] or SPEC: build(k)
