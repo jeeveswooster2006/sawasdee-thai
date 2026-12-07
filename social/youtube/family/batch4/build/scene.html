@@ -71,7 +71,7 @@ body { font-family: Sarabun, sans-serif; color: var(--ink); position: relative; 
   <h2>Learn a language<br>together as a family</h2>
   <div class="langs">🇹🇭 Thai · 🇫🇷 French · 🇪🇸 Spanish<br>🇮🇹 Italian · 🇬🇧 English</div>
   <div class="free">Free · no ads · 5-minute lessons</div>
-  <div class="link">nongchang.co.uk/yt</div>
+  <div class="link" id="endlink">nongchang.co.uk/yt</div>
 </div>
 <script>
 const q = new URLSearchParams(location.search);
@@ -83,6 +83,7 @@ let TL;
 for (let i = 0; i < 24; i++) $("wave").appendChild(document.createElement("i"));
 fetch("tl-" + (q.get("s") || "th-restaurant") + ".json").then((r) => r.json()).then(async (tl) => {
   TL = tl;
+  if (tl.link) { const l = document.getElementById("endlink"); l.textContent = tl.link; if (tl.link.length > 20) { l.style.fontSize = "46px"; l.style.whiteSpace = "nowrap"; } }
   $("pill").textContent = (tl.pill ? tl.pill + " " : tl.kind === "sayings" ? LANG[tl.lang] + " sayings " : "Holiday " + LANG[tl.lang] + " ") + tl.flag;
   $("hookEmoji").textContent = tl.emoji; $("hookH").textContent = tl.hook; $("hookP").textContent = tl.sub;
   tl.clips.forEach(() => { const d = document.createElement("div"); d.className = "dot"; $("dots").appendChild(d); });

@@ -19,6 +19,12 @@ def specs():
                                   roman=w.get("roman", "") if L == "th" else "", en=w["en"], emoji=w.get("emoji") or EMO.get(base, ""),
                                   literal="", kind="phrase"))
             out[f"{L}-{t}"] = dict(lang=L, kind="phrases", hook=h.format(c=COUNTRY[L], l=LANG[L]), sub=s, emoji=e, items=items)
+    # One extra for the Thai for kids guide (nongchang.co.uk/thai-for-kids).
+    items = []
+    for i in ["b1-l1-0", "b1-l1-1", "fam-l1-0", "fam-l1-1", "food-l2-5"]:
+        w = ix[i]; p = audio("th", i); assert os.path.exists(C + p), p
+        items.append(dict(path=p, id=i, native=w["thai"], roman=w.get("roman", ""), en=w["en"], emoji=w.get("emoji", ""), literal="", kind="phrase"))
+    out["th-kids"] = dict(lang="th", kind="phrases", hook="Teaching your kids Thai?", sub="5 first words to learn together", emoji="🐘", items=items)
     return out
 if __name__ == "__main__":
     for k, v in specs().items(): print(k, "|", v["hook"], "|", v["sub"], "|", [(x["native"], x["roman"], x["en"], x["emoji"]) for x in v["items"]])
