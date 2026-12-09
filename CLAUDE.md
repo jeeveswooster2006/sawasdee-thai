@@ -83,6 +83,15 @@ Tick items off here (move to the right section's notes) as they're done; add new
 ## What works on social (Paul, 24 Nov 2026)
 - The Loy Krathong Reel (animated mascot clips + a real festival story) passed 1,300 Instagram views, far above any picture card. Paul: "I think the animation really helped". Lean on animated mascot Reels (real moments, festivals, natural animal actions) over static cards; plan January as mostly Reels. Keep the end-card "Link in bio" line on every Reel. 30 Nov: the Loy Krathong Reel reached 1,943 views (Paul), still our best by far, but no sign-ups came from Instagram/Facebook links (only 1 sign-up since 23 Nov, no source).
 
+## What to make (Paul, 9 Dec 2026: "plan all new videos around them")
+- Views analysis 9 Dec (YouTube, Instagram, Facebook): upload time made no clear difference (same slot ranged 0-196 views); TOPIC did. Plan every new video around the three that work:
+  1. **Real moments and festivals** (Loy Krathong 1,961 Instagram views, our best by far): a real festival or family moment, its story, and the word for it.
+  2. **Useful phrases for parents and travellers** (holiday restaurant/shopping/"when you're stuck"/"learn first" Shorts: 30-196 YouTube views each): words a family actually needs on a trip or at home.
+  3. **Funny sayings** ("sayings that make no sense in English": up to 167 views): word for word, then the real meaning.
+- Avoid: plain mascot Shorts with no real moment or useful phrase (mascot Christmas Shorts got 0-1 YouTube views). Mascots and the human family can still appear, but inside one of the three topics.
+- Time of day: don't fuss. The 08:00 vs 16:00 YouTube test (18-27 Jan) decides the default slot.
+- TikTok per-video views can't be read through the tools; ask Paul for a screenshot of his TikTok video list when checking.
+
 ## Special occasions plan (Paul, 24 Nov 2026: "get something in place for each of them"; be clever with credits)
 - One animated mascot Reel per big occasion (natural actions, nothing held, limb rule), cheap code Shorts for small ones. Every Reel gets the "Link in bio" end-card line; YouTube copies without it.
 - **Cheaper clips (checked 24 Nov with free estimates):** Omni 1.2 at 720p, 5 s, no draft ≈ 2,140 credits (was ~5,300 with an 8 s draft + remake); Veo 3.1 Lite 8 s, no audio ≈ 1,450, but it has no reference-picture input, so it needs a start picture of the mascot first (~300, limb-check the still before animating) ≈ 1,750 total. TESTED 24 Nov (Paul: "Yes try it"): Torito Inocentes, start picture (gemini-3.1-flash-lite-image + Torito reference, 309) then Veo 3.1 Lite (1,454) = 1,763; looks as good as Omni/Veo Fast, every frame passed the limb check, and the still can be checked before the video is paid for. It may wander (Torito jumped out of shot for 1.3 s; cut in the edit). **Default method from now on** for normal scenes; clip and still on originals social/youtube/occasions/clips/. Veo 3.1 Fast (≈ 4,850 no audio) only for tricky-limb scenes. Pad short clips with a freeze frame in the edit.
