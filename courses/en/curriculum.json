@@ -1191,7 +1191,7 @@
          "fr": "fromage",
          "es": "queso",
          "it": "formaggio",
-         "en": "A yellow food made from milk"
+         "en": "A food made from milk"
         },
         "note": {
          "th": "ชีสเป็นนามนับไม่ได้ ไม่ต้องใส่ a",
@@ -1488,7 +1488,7 @@
          "fr": "Où sont les toilettes ?",
          "es": "¿Dónde está el baño?",
          "it": "Dov’è il bagno?",
-         "en": "A question to find the place where you wash your hands"
+         "en": "A question to find where you can go for a wee or a poo"
         },
         "accept": {
          "th": [],
@@ -9286,7 +9286,7 @@
          "th": "เรียน ท่านผู้เกี่ยวข้อง",
          "fr": "Madame, Monsieur",
          "es": "Estimados señores",
-         "it": "Gentili signori",
+         "it": "Gentile Signore o Signora",
          "en": "Words to begin a formal letter"
         },
         "accept": {
@@ -9296,7 +9296,8 @@
           "Estimado señor o señora"
          ],
          "it": [
-          "Egregio signore o signora"
+          "Egregio signore o signora",
+          "Gentili signori"
          ]
         },
         "id": "en-prof-l1-0"
