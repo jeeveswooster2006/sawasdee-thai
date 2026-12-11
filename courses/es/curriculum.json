@@ -1257,11 +1257,12 @@
        },
        {
         "id": "es-trv-l2-4",
-        "text": "la puerta",
-        "en": "Gate",
+        "text": "la puerta de embarque",
+        "en": "Boarding gate",
         "accept": [
-         "door",
-         "the gate"
+         "gate",
+         "the gate",
+         "the boarding gate"
         ],
         "emoji": "🚪"
        },
@@ -2952,7 +2953,7 @@
       "words": [
        {
         "id": "es-dlg-l2-0",
-        "text": "¿Me puedes ayudar?",
+        "text": "¿Me puede ayudar?",
         "en": "Can you help me?",
         "accept": [
          "could you help me"
@@ -2980,7 +2981,7 @@
        },
        {
         "id": "es-dlg-l2-3",
-        "text": "¿Hablas inglés?",
+        "text": "¿Habla inglés?",
         "en": "Do you speak English?",
         "emoji": "🇬🇧"
        }

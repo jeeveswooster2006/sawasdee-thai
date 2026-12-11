@@ -2362,7 +2362,7 @@
        },
        {
         "id": "fr-res-l1-2",
-        "text": "Qu'est-ce que tu veux boire ?",
+        "text": "Qu'est-ce que vous souhaitez boire ?",
         "en": "What would you like to drink?",
         "accept": [
          "what do you want to drink"

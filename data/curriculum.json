@@ -4921,21 +4921,30 @@
               },
               {
                 "id": "prv-l1-3",
-                "thai": "รักวัวให้ผูก รักลูกให้ตี",
-                "roman": "rák wua hâi phùuk rák lûuk hâi tii",
-                "en": "Spare the rod, spoil the child",
+                "thai": "ความพยายามอยู่ที่ไหน ความสำเร็จอยู่ที่นั่น",
+                "roman": "khwaam phá-yaa-yaam yùu thîi nǎi khwaam sǎm-rèt yùu thîi nân",
+                "en": "Where there is effort, there is success",
                 "tone": "",
                 "tones": [
+                  "mid",
                   "high",
                   "mid",
-                  "falling",
+                  "mid",
                   "low",
-                  "high",
                   "falling",
+                  "rising",
+                  "mid",
+                  "rising",
+                  "low",
+                  "low",
                   "falling",
-                  "mid"
+                  "falling"
                 ],
-                "emoji": "🌱"
+                "emoji": "💪",
+                "accept": [
+                  "where there's a will, there's a way",
+                  "where there is a will there is a way"
+                ]
               },
               {
                 "id": "prv-l1-4",
