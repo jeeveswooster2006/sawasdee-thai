@@ -2159,7 +2159,8 @@
                   "my name is",
                   "my name is... (male)"
                 ],
-                "emoji": "🙋‍♂️"
+                "emoji": "🙋‍♂️",
+                "note": "ผม (phǒm) means \"I\" when a man or boy is speaking; women and girls usually say ฉัน (chǎn). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "sen-l1-1",
@@ -2175,7 +2176,8 @@
                   "my name is",
                   "my name is... (female)"
                 ],
-                "emoji": "🙋‍♀️"
+                "emoji": "🙋‍♀️",
+                "note": "ฉัน (chǎn) means \"I\", usually when a woman or girl is speaking; men and boys say ผม (phǒm). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "sen-l1-2",
@@ -2188,7 +2190,8 @@
                   "low",
                   "mid"
                 ],
-                "emoji": "🍽️"
+                "emoji": "🍽️",
+                "note": "ผม (phǒm) means \"I\" when a man or boy is speaking; women and girls usually say ฉัน (chǎn). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "sen-l1-3",
@@ -2200,7 +2203,8 @@
                   "rising",
                   "falling"
                 ],
-                "emoji": "👍"
+                "emoji": "👍",
+                "note": "ฉัน (chǎn) means \"I\", usually when a woman or girl is speaking; men and boys say ผม (phǒm). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "sen-l1-5",
@@ -2214,7 +2218,8 @@
                   "falling",
                   "mid"
                 ],
-                "emoji": "❤️"
+                "emoji": "❤️",
+                "note": "ฉัน (chǎn) means \"I\", usually when a woman or girl is speaking; men and boys say ผม (phǒm). Thai often leaves out \"I\" altogether."
               }
             ]
           },
@@ -2234,7 +2239,8 @@
                   "mid",
                   "mid"
                 ],
-                "emoji": "🏫"
+                "emoji": "🏫",
+                "note": "ผม (phǒm) means \"I\" when a man or boy is speaking; women and girls usually say ฉัน (chǎn). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "sen-l2-1",
@@ -2248,7 +2254,8 @@
                   "falling",
                   "falling"
                 ],
-                "emoji": "🏠"
+                "emoji": "🏠",
+                "note": "ฉัน (chǎn) means \"I\", usually when a woman or girl is speaking; men and boys say ผม (phǒm). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "sen-l2-3",
@@ -2261,7 +2268,8 @@
                   "rising",
                   "falling"
                 ],
-                "emoji": "🤤"
+                "emoji": "🤤",
+                "note": "ผม (phǒm) means \"I\" when a man or boy is speaking; women and girls usually say ฉัน (chǎn). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "sen-l2-4",
@@ -3120,7 +3128,8 @@
                   "mid",
                   "low"
                 ],
-                "emoji": "🇬🇧"
+                "emoji": "🇬🇧",
+                "note": "ผม (phǒm) means \"I\" when a man or boy is speaking; women and girls usually say ฉัน (chǎn). Thai often leaves out \"I\" altogether."
               }
             ]
           }
@@ -3848,7 +3857,8 @@
                   "rising",
                   "high"
                 ],
-                "emoji": "🆘"
+                "emoji": "🆘",
+                "note": "ผม (phǒm) means \"I\" when a man or boy is speaking; women and girls usually say ฉัน (chǎn). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "dlg-l2-3",
@@ -4181,7 +4191,8 @@
                   "rising",
                   "rising"
                 ],
-                "emoji": "🗣️"
+                "emoji": "🗣️",
+                "note": "ผม (phǒm) means \"I\" when a man or boy is speaking; women and girls usually say ฉัน (chǎn). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "opn-l1-4",
@@ -5198,7 +5209,8 @@
                   "low",
                   "mid"
                 ],
-                "emoji": "⏰"
+                "emoji": "⏰",
+                "note": "ฉัน (chǎn) means \"I\", usually when a woman or girl is speaking; men and boys say ผม (phǒm). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "rdg-l1-1",
@@ -5217,7 +5229,8 @@
                   "mid",
                   "mid"
                 ],
-                "emoji": "🍳"
+                "emoji": "🍳",
+                "note": "ฉัน (chǎn) means \"I\", usually when a woman or girl is speaking; men and boys say ผม (phǒm). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "rdg-l1-2",
@@ -5237,7 +5250,8 @@
                   "falling",
                   "mid"
                 ],
-                "emoji": "👨‍🍳"
+                "emoji": "👨‍🍳",
+                "note": "ฉัน (chǎn) means \"I\", usually when a woman or girl is speaking; men and boys say ผม (phǒm). Thai often leaves out \"I\" altogether."
               },
               {
                 "id": "rdg-l1-3",

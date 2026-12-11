@@ -3775,9 +3775,10 @@
        {
         "id": "es-prv-l1-2",
         "text": "En boca cerrada no entran moscas",
-        "en": "Silence is golden",
+        "en": "Keep quiet and you'll stay out of trouble",
         "accept": [
-         "keep your mouth shut"
+         "keep your mouth shut",
+         "silence is golden"
         ],
         "emoji": "🤐"
        },
