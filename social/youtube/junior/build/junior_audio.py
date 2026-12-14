@@ -1,4 +1,4 @@
-"""Pierce learns hello: timeline + audio. Writes tl-pierce.json and mix-pierce.wav."""
+"""Junior learns hello: timeline + audio. Writes tl-junior.json and mix-junior.wav."""
 import json, wave
 import numpy as np
 import build_audio as B
@@ -6,18 +6,18 @@ import build_audio as B
 SR = B.SR
 dur = lambda n: len(B.load(n)) / SR
 LANGS = [
-    dict(k="th", flag="🇹🇭 Thai", word="สวัสดี", rom="sa-wàt-dii", line="pi-th", wclip="w-th-hello", text="Hi Pierce! In Thai, we say..."),
-    dict(k="fr", flag="🇫🇷 French", word="Bonjour !", rom="", line="pi-fr", wclip="w-fr-hello", text="Hi Pierce! In French, we say..."),
-    dict(k="es", flag="🇪🇸 Spanish", word="¡Hola!", rom="", line="pi-es", wclip="w-es-hello", text="Hi Pierce! In Spanish, we say..."),
-    dict(k="it", flag="🇮🇹 Italian", word="Buongiorno!", rom="", line="pi-it", wclip="w-it-hello", text="Hi Pierce! In Italian, we say..."),
-    dict(k="en", flag="🇬🇧 English", word="Hello!", rom="", line="pi-en", wclip="w-en-hello", text="Hi Pierce! In English, we say..."),
+    dict(k="th", flag="🇹🇭 Thai", word="สวัสดี", rom="sa-wàt-dii", line="pi-th", wclip="w-th-hello", text="Hi Junior! In Thai, we say..."),
+    dict(k="fr", flag="🇫🇷 French", word="Bonjour !", rom="", line="pi-fr", wclip="w-fr-hello", text="Hi Junior! In French, we say..."),
+    dict(k="es", flag="🇪🇸 Spanish", word="¡Hola!", rom="", line="pi-es", wclip="w-es-hello", text="Hi Junior! In Spanish, we say..."),
+    dict(k="it", flag="🇮🇹 Italian", word="Buongiorno!", rom="", line="pi-it", wclip="w-it-hello", text="Hi Junior! In Italian, we say..."),
+    dict(k="en", flag="🇬🇧 English", word="Hello!", rom="", line="pi-en", wclip="w-en-hello", text="Hi Junior! In English, we say..."),
 ]
 clips = []; segs = []
 def put(name, at, who, text=None, word=False):
     clips.append(dict(name=name, start=round(at, 3), dur=round(dur(name), 3), who=who, text=text, word=word)); return at + dur(name)
 
 t = 0.0
-e = put("pi-intro", 0.5, "th", "This is Pierce! Today he's learning to say hello in five languages!")
+e = put("pi-intro", 0.5, "th", "This is Junior! Today he's learning to say hello in five languages!")
 segs.append(dict(kind="intro", start=0.0, end=round(e + 0.5, 3))); t = e + 0.5
 for i, L in enumerate(LANGS):
     s = t; e = put(L["line"], s + 0.25, L["k"], L["text"])
@@ -26,7 +26,7 @@ for i, L in enumerate(LANGS):
     end = max(s + 6.6, e + 0.45)
     segs.append(dict(kind="lang", clip=i + 1, start=round(s, 3), end=round(end, 3), w1=round(w1, 3), **{k: L[k] for k in ("k", "flag", "word", "rom")}))
     t = end
-s = t; e = put("pi-end", s + 0.3, "th", "Well done, Pierce! Now you can say hello in five languages!")
+s = t; e = put("pi-end", s + 0.3, "th", "Well done, Junior! Now you can say hello in five languages!")
 end = max(s + 6.4, e + 0.6)
 segs.append(dict(kind="group", clip=6, start=round(s, 3), end=round(end, 3), wave=round(e + 0.05, 3))); t = end
 END = round(t, 3)
@@ -49,7 +49,7 @@ sm = np.convolve(venv, np.ones(k) / k, mode="same")
 mus *= (1 - 0.62 * np.clip(sm / 0.04, 0, 1))[:, None]
 mix = mus * 0.8 + vb + sfx
 mix /= max(1.0, np.abs(mix).max() / 0.95)
-with wave.open(B.D + "mix-pierce.wav", "wb") as w:
+with wave.open(B.D + "mix-junior.wav", "wb") as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
-json.dump(dict(total=TOTAL, end=END, segs=segs, clips=clips), open(B.D + "tl-pierce.json", "w"), ensure_ascii=False, indent=1)
+json.dump(dict(total=TOTAL, end=END, segs=segs, clips=clips), open(B.D + "tl-junior.json", "w"), ensure_ascii=False, indent=1)
 print("total", TOTAL, "end", END); [print(s) for s in segs]

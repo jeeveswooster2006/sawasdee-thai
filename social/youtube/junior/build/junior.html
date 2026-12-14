@@ -22,7 +22,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font
  radial-gradient(circle at 48px 11px,#E0507A 8px,transparent 9px) 0 0/96px 22px repeat-x,
  radial-gradient(circle at 80px 11px,#F2A024 8px,transparent 9px) 0 0/96px 22px repeat-x}
 </style></head><body>
-<div id="title" class="abs pill" style="top:100px;left:50%;font-size:72px;padding:16px 52px">Pierce says hello! 👋</div>
+<div id="title" class="abs pill" style="top:100px;left:50%;font-size:72px;padding:16px 52px">Junior says hello! 👋</div>
 <div id="flag" class="abs pill" style="left:50%;font-size:46px;padding:10px 34px;background:#007767;box-shadow:0 8px 0 #005a4e"></div>
 <div id="word" class="abs card" style="left:50%;width:760px;padding:26px 30px"></div>
 <div id="chips" class="abs" style="left:50%;top:0;width:1000px;display:flex;flex-wrap:wrap;justify-content:center;gap:16px"></div>
@@ -76,7 +76,7 @@ window.renderAt=function(t){
     endM.forEach((d,i)=>{d.style.left=(100+i*200)+'px';d.style.top='130px';d.style.transform=`translate(-50%,-50%) scale(${easeBack((u-0.15*i)/0.5)}) translateY(${Math.sin(t*6+i)*14}px)`;});
     $('eu').style.transform=`scale(${easeBack((u-0.6)/0.5)*(1+0.04*Math.sin(t*5))})`;}
 };
-fetch('tl-pierce.json').then(r=>r.json()).then(async j=>{TL=j;
+fetch('tl-junior.json').then(r=>r.json()).then(async j=>{TL=j;
   await Promise.all(['600 40px Mitr','500 40px Mitr','600 40px Sarabun','600 40px "Noto Color Emoji"'].map(f=>document.fonts.load(f,'Aa สวัสดี à ¡ 👋🎤')));
   await Promise.all(['th','fr','es','it','en'].map(k=>{const i=new Image();i.src=`m-${k}.png`;return i.decode().catch(()=>{});}));
   await document.fonts.ready; renderAt(0); window.READY=true;});
