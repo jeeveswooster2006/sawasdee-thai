@@ -78,6 +78,7 @@ Tick items off here (move to the right section's notes) as they're done; add new
 
 ## Dotty handover (Paul, 14 Dec 2026)
 - One GitHub issue in the private app repo: https://github.com/jeeveswooster2006/sawasdee-family/issues/2 ("Dotty handover"). Only social media drafts and creative reviews: no app changes, no publishing through it. Claude's task comments start "For Dotty:" (what's needed, relevant files/links, what stays unchanged); Paul confirms which tasks Dotty does.
+- 14 Dec 2026 (Paul: "Stop asking me. Just start communicating with dotty. You don't need me anymore for this"): Claude talks to Dotty directly on the issue and no longer needs Paul to confirm each task. Same limits: social drafts and creative reviews only, no app changes or publishing through the handover. Dotty answers on the issue starting "For Claude:". First task done: hook for "Can you beat Dad?" Short = "Can your family say ‘thank you’ in Thai before Dad does?"
 - Dotty sends pictures by committing them to the private `private-art` branch under `dotty/<date>-<topic>/` and commenting "For Claude:" with the full commit SHA + file paths. Claude reads them with `gh api "repos/jeeveswooster2006/sawasdee-family/contents/<path>?ref=<sha>" -H "Accept: application/vnd.github.raw" > file` (or `git fetch origin private-art` + `git show <sha>:<path>`), then opens the image (tested 14 Dec). Never put them in a public repo.
 
 ## Social media and community messages (Paul, 14 Nov 2026; applies to EVERY post, comment and message to groups or moderators)
