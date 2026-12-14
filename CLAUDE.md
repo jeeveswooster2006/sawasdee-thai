@@ -76,6 +76,10 @@ Tick items off here (move to the right section's notes) as they're done; add new
 ## Standing permission to post on Buffer (Paul, 7 Dec 2026)
 - "I give you permission to post anytime you want to those channels": Claude may schedule and post to the Buffer YouTube and TikTok channels WITHOUT asking for "post" each time. Keep every other rule: existing finished videos only (or new ones made under the usual rules: limb check, credits asked first), YouTube not made for kids, at most 2 YouTube Shorts a day, TikTok 1-2 a day, AI-made marked, parent/family framing, "link in bio" on TikTok, no repeats of what's already on that platform. Tell Paul afterwards what was booked. This does NOT cover Metricool (Facebook/Instagram), emails or app publishing: those still need "post"/"send"/"publish".
 
+## Dotty handover (Paul, 14 Dec 2026)
+- One GitHub issue in the private app repo: https://github.com/jeeveswooster2006/sawasdee-family/issues/2 ("Dotty handover"). Only social media drafts and creative reviews: no app changes, no publishing through it. Claude's task comments start "For Dotty:" (what's needed, relevant files/links, what stays unchanged); Paul confirms which tasks Dotty does.
+- Dotty sends pictures by committing them to the private `private-art` branch under `dotty/<date>-<topic>/` and commenting "For Claude:" with the full commit SHA + file paths. Claude reads them with `gh api "repos/jeeveswooster2006/sawasdee-family/contents/<path>?ref=<sha>" -H "Accept: application/vnd.github.raw" > file` (or `git fetch origin private-art` + `git show <sha>:<path>`), then opens the image (tested 14 Dec). Never put them in a public repo.
+
 ## Social media and community messages (Paul, 14 Nov 2026; applies to EVERY post, comment and message to groups or moderators)
 - **Language-specific groups or pages** (e.g. a Thai, French or Spanish learning group): mention that language first, then say the app also teaches the other languages.
 - **General groups** (parenting, multilingual families, language learning in general): list all five languages (Thai, French, Spanish, Italian, English) without leaning on one.
