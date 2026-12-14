@@ -81,3 +81,19 @@ Check Leo's neckerchief in every frame: it must be a full St George cross, never
 **🇬🇧 TikTok:** "Learning English as a family? 🐮🦆 Old MacDonald had a farm… with a surprise at the end! Sing it together. Learn Thai, French, Spanish, Italian and English together as a family, free: link in bio (made with AI) #learnenglish #esl #bilingualfamily #nurseryrhymes #familylearning"
 
 **🇬🇧 YouTube title:** "Old MacDonald… with a lion?! 🦁 Sing-along for the whole family #shorts"
+
+---
+
+## Method chosen (Paul, 14 Dec: "write the prompts and go with the mix")
+
+**Start pictures:** ChatGPT makes all 8 for free, in 9:16 portrait, from the prompts below. Claude limb-checks every picture at full size before anything is animated.
+
+**Animation (about 19,000 credits in all):**
+
+| What | Clips | Credits |
+|---|---|---|
+| Veo 3.1 Fast, start picture, no audio (ES clip 1 Torito trots in, EN clip 4 Leo pops up) | 2 | about 9,700 |
+| Veo 3.1 Lite, start picture, no audio (the other 6) | 6 | about 8,700 |
+| Music v2.5 songs, 32 s each | 2 | about 1,000 |
+
+The prompts were sent to Paul in chat on 14 Dec; the pictures are saved in private-art `nursery/` when they come back.
