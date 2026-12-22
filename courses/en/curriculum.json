@@ -334,6 +334,369 @@
     ]
    },
    {
+    "id": "en-animals",
+    "title": {
+     "en": "Animals",
+     "th": "สัตว์",
+     "fr": "Les animaux",
+     "es": "Los animales",
+     "it": "Gli animali"
+    },
+    "tagline": {
+     "en": "Pets, farm friends and a few wild ones.",
+     "th": "สัตว์เลี้ยง สัตว์ในฟาร์ม และสัตว์ป่า",
+     "fr": "Animaux de compagnie, de la ferme et sauvages.",
+     "es": "Mascotas, animales de granja y algunos salvajes.",
+     "it": "Animali di casa, di fattoria e qualcuno selvatico."
+    },
+    "extra": true,
+    "lessons": [
+     {
+      "id": "en-animals-l1",
+      "title": {
+       "en": "Pets",
+       "th": "สัตว์เลี้ยง",
+       "fr": "Animaux de compagnie",
+       "es": "Mascotas",
+       "it": "Animali di casa"
+      },
+      "words": [
+       {
+        "text": "the dog",
+        "emoji": "🐶",
+        "meanings": {
+         "th": "หมาตัวนั้น",
+         "fr": "le chien",
+         "es": "el perro",
+         "it": "il cane",
+         "en": "A dog that we both know about"
+        },
+        "note": {
+         "th": "ภาษาไทยไม่มีคำว่า the — ใช้เมื่อทั้งสองฝ่ายรู้ว่าพูดถึงอะไร",
+         "fr": "« the » ne change jamais, au masculin comme au féminin, au singulier comme au pluriel.",
+         "es": "«the» nunca cambia: sirve para masculino, femenino, singular y plural.",
+         "it": "«the» non cambia mai: vale per maschile, femminile, singolare e plurale.",
+         "en": "\"The\" never changes. We use it when everyone knows which one."
+        },
+        "id": "en-art-l1-0"
+       },
+       {
+        "text": "the cat",
+        "emoji": "🐱",
+        "meanings": {
+         "th": "แมวตัวนั้น",
+         "fr": "le chat",
+         "es": "el gato",
+         "it": "il gatto",
+         "en": "A cat that we both know about"
+        },
+        "id": "en-art-l1-1"
+       },
+       {
+        "text": "rabbit",
+        "emoji": "🐰",
+        "meanings": {
+         "th": "กระต่าย",
+         "fr": "lapin",
+         "es": "conejo",
+         "it": "coniglio",
+         "en": "A small animal with long ears"
+        },
+        "id": "en-animals-l1-2"
+       },
+       {
+        "text": "mouse",
+        "emoji": "🐭",
+        "meanings": {
+         "th": "หนู",
+         "fr": "souris",
+         "es": "ratón",
+         "it": "topo",
+         "en": "A tiny animal with a long tail"
+        },
+        "id": "en-animals-l1-3"
+       },
+       {
+        "text": "bird",
+        "emoji": "🐦",
+        "meanings": {
+         "th": "นก",
+         "fr": "oiseau",
+         "es": "pájaro",
+         "it": "uccello",
+         "en": "An animal with wings and feathers"
+        },
+        "id": "en-animals-l1-4"
+       },
+       {
+        "text": "tortoise",
+        "emoji": "🐢",
+        "meanings": {
+         "th": "เต่า",
+         "fr": "tortue",
+         "es": "tortuga",
+         "it": "tartaruga",
+         "en": "A slow animal with a hard shell"
+        },
+        "id": "en-animals-l1-5"
+       }
+      ]
+     },
+     {
+      "id": "en-animals-l2",
+      "title": {
+       "en": "On the farm",
+       "th": "ในฟาร์ม",
+       "fr": "À la ferme",
+       "es": "En la granja",
+       "it": "Nella fattoria"
+      },
+      "words": [
+       {
+        "text": "cow",
+        "emoji": "🐮",
+        "meanings": {
+         "th": "วัว",
+         "fr": "vache",
+         "es": "vaca",
+         "it": "mucca",
+         "en": "A farm animal that gives milk"
+        },
+        "id": "en-animals-l2-0"
+       },
+       {
+        "text": "pig",
+        "emoji": "🐷",
+        "meanings": {
+         "th": "หมู",
+         "fr": "cochon",
+         "es": "cerdo",
+         "it": "maiale",
+         "en": "A pink farm animal"
+        },
+        "id": "en-animals-l2-1"
+       },
+       {
+        "text": "horse",
+        "emoji": "🐴",
+        "meanings": {
+         "th": "ม้า",
+         "fr": "cheval",
+         "es": "caballo",
+         "it": "cavallo",
+         "en": "A big animal you can ride"
+        },
+        "id": "en-animals-l2-2"
+       },
+       {
+        "text": "sheep",
+        "emoji": "🐑",
+        "meanings": {
+         "th": "แกะ",
+         "fr": "mouton",
+         "es": "oveja",
+         "it": "pecora",
+         "en": "A farm animal with a woolly coat"
+        },
+        "id": "en-animals-l2-3"
+       },
+       {
+        "text": "duck",
+        "emoji": "🦆",
+        "meanings": {
+         "th": "เป็ด",
+         "fr": "canard",
+         "es": "pato",
+         "it": "papera",
+         "en": "A bird that swims and says quack"
+        },
+        "id": "en-animals-l2-4"
+       },
+       {
+        "text": "hen",
+        "emoji": "🐔",
+        "meanings": {
+         "th": "ไก่",
+         "fr": "poule",
+         "es": "gallina",
+         "it": "gallina",
+         "en": "A farm bird that lays eggs"
+        },
+        "id": "en-animals-l2-5"
+       }
+      ]
+     },
+     {
+      "id": "en-animals-l3",
+      "title": {
+       "en": "Wild animals",
+       "th": "สัตว์ป่า",
+       "fr": "Animaux sauvages",
+       "es": "Animales salvajes",
+       "it": "Animali selvatici"
+      },
+      "words": [
+       {
+        "text": "elephant",
+        "emoji": "🐘",
+        "meanings": {
+         "th": "ช้าง",
+         "fr": "éléphant",
+         "es": "elefante",
+         "it": "elefante",
+         "en": "A huge animal with a trunk"
+        },
+        "id": "en-animals-l3-0"
+       },
+       {
+        "text": "lion",
+        "emoji": "🦁",
+        "meanings": {
+         "th": "สิงโต",
+         "fr": "lion",
+         "es": "león",
+         "it": "leone",
+         "en": "A big wild cat with a mane"
+        },
+        "id": "en-animals-l3-1"
+       },
+       {
+        "text": "tiger",
+        "emoji": "🐯",
+        "meanings": {
+         "th": "เสือ",
+         "fr": "tigre",
+         "es": "tigre",
+         "it": "tigre",
+         "en": "A big wild cat with stripes"
+        },
+        "id": "en-animals-l3-2"
+       },
+       {
+        "text": "monkey",
+        "emoji": "🐵",
+        "meanings": {
+         "th": "ลิง",
+         "fr": "singe",
+         "es": "mono",
+         "it": "scimmia",
+         "en": "An animal that climbs trees and loves bananas"
+        },
+        "id": "en-animals-l3-3"
+       },
+       {
+        "text": "bear",
+        "emoji": "🐻",
+        "meanings": {
+         "th": "หมี",
+         "fr": "ours",
+         "es": "oso",
+         "it": "orso",
+         "en": "A big furry animal that loves honey"
+        },
+        "id": "en-animals-l3-4"
+       },
+       {
+        "text": "snake",
+        "emoji": "🐍",
+        "meanings": {
+         "th": "งู",
+         "fr": "serpent",
+         "es": "serpiente",
+         "it": "serpente",
+         "en": "A long animal with no legs"
+        },
+        "id": "en-animals-l3-5"
+       }
+      ]
+     },
+     {
+      "id": "en-animals-l4",
+      "title": {
+       "en": "Little creatures",
+       "th": "สัตว์ตัวเล็ก",
+       "fr": "Petites bêtes",
+       "es": "Bichitos",
+       "it": "Animaletti"
+      },
+      "words": [
+       {
+        "text": "butterfly",
+        "emoji": "🦋",
+        "meanings": {
+         "th": "ผีเสื้อ",
+         "fr": "papillon",
+         "es": "mariposa",
+         "it": "farfalla",
+         "en": "An insect with big, colourful wings"
+        },
+        "id": "en-animals-l4-0"
+       },
+       {
+        "text": "bee",
+        "emoji": "🐝",
+        "meanings": {
+         "th": "ผึ้ง",
+         "fr": "abeille",
+         "es": "abeja",
+         "it": "ape",
+         "en": "An insect that makes honey"
+        },
+        "id": "en-animals-l4-1"
+       },
+       {
+        "text": "ant",
+        "emoji": "🐜",
+        "meanings": {
+         "th": "มด",
+         "fr": "fourmi",
+         "es": "hormiga",
+         "it": "formica",
+         "en": "A tiny insect that lives in a big group"
+        },
+        "id": "en-animals-l4-2"
+       },
+       {
+        "text": "spider",
+        "emoji": "🕷️",
+        "meanings": {
+         "th": "แมงมุม",
+         "fr": "araignée",
+         "es": "araña",
+         "it": "ragno",
+         "en": "A small creature with eight legs"
+        },
+        "id": "en-animals-l4-3"
+       },
+       {
+        "text": "frog",
+        "emoji": "🐸",
+        "meanings": {
+         "th": "กบ",
+         "fr": "grenouille",
+         "es": "rana",
+         "it": "rana",
+         "en": "A small green animal that jumps"
+        },
+        "id": "en-animals-l4-4"
+       },
+       {
+        "text": "snail",
+        "emoji": "🐌",
+        "meanings": {
+         "th": "หอยทาก",
+         "fr": "escargot",
+         "es": "caracol",
+         "it": "lumaca",
+         "en": "A slow creature with a shell on its back"
+        },
+        "id": "en-animals-l4-5"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "id": "en-numbers1",
     "title": {
      "en": "Numbers 1–10",
@@ -970,6 +1333,205 @@
     ]
    },
    {
+    "id": "en-body",
+    "title": {
+     "en": "My Body",
+     "th": "ร่างกายของฉัน",
+     "fr": "Mon corps",
+     "es": "Mi cuerpo",
+     "it": "Il mio corpo"
+    },
+    "tagline": {
+     "en": "From your nose to your toes.",
+     "th": "ตั้งแต่จมูกถึงปลายเท้า",
+     "fr": "Du nez jusqu’aux orteils.",
+     "es": "De la nariz a los pies.",
+     "it": "Dal naso alla punta dei piedi."
+    },
+    "extra": true,
+    "lessons": [
+     {
+      "id": "en-body-l1",
+      "title": {
+       "en": "My face",
+       "th": "หน้าของฉัน",
+       "fr": "Mon visage",
+       "es": "Mi cara",
+       "it": "Il mio viso"
+      },
+      "words": [
+       {
+        "text": "eye",
+        "emoji": "👁️",
+        "meanings": {
+         "th": "ตา",
+         "fr": "œil",
+         "es": "ojo",
+         "it": "occhio",
+         "en": "You see with it"
+        },
+        "id": "en-body-l1-0"
+       },
+       {
+        "text": "ear",
+        "emoji": "👂",
+        "meanings": {
+         "th": "หู",
+         "fr": "oreille",
+         "es": "oreja",
+         "it": "orecchio",
+         "en": "You hear with it"
+        },
+        "id": "en-body-l1-1"
+       },
+       {
+        "text": "nose",
+        "emoji": "👃",
+        "meanings": {
+         "th": "จมูก",
+         "fr": "nez",
+         "es": "nariz",
+         "it": "naso",
+         "en": "You smell with it"
+        },
+        "id": "en-body-l1-2"
+       },
+       {
+        "text": "mouth",
+        "emoji": "👄",
+        "meanings": {
+         "th": "ปาก",
+         "fr": "bouche",
+         "es": "boca",
+         "it": "bocca",
+         "en": "You eat and talk with it"
+        },
+        "id": "en-body-l1-3"
+       },
+       {
+        "text": "tooth",
+        "emoji": "🦷",
+        "meanings": {
+         "th": "ฟัน",
+         "fr": "dent",
+         "es": "diente",
+         "it": "dente",
+         "en": "White and hard. You bite with it"
+        },
+        "id": "en-body-l1-4"
+       },
+       {
+        "text": "hair",
+        "emoji": "💇",
+        "meanings": {
+         "th": "ผม",
+         "fr": "cheveux",
+         "es": "pelo",
+         "it": "capelli",
+         "en": "It grows on your head"
+        },
+        "id": "en-body-l1-5"
+       }
+      ]
+     },
+     {
+      "id": "en-body-l2",
+      "title": {
+       "en": "Head to toe",
+       "th": "ตั้งแต่หัวจรดเท้า",
+       "fr": "De la tête aux pieds",
+       "es": "De la cabeza a los pies",
+       "it": "Dalla testa ai piedi"
+      },
+      "words": [
+       {
+        "text": "head",
+        "emoji": "🙂",
+        "meanings": {
+         "th": "หัว",
+         "fr": "tête",
+         "es": "cabeza",
+         "it": "testa",
+         "en": "The top part of you, with your face on it"
+        },
+        "id": "en-body-l2-0"
+       },
+       {
+        "text": "hand",
+        "emoji": "✋",
+        "meanings": {
+         "th": "มือ",
+         "fr": "main",
+         "es": "mano",
+         "it": "mano",
+         "en": "You wave with it"
+        },
+        "id": "en-body-l2-1"
+       },
+       {
+        "text": "finger",
+        "emoji": "☝️",
+        "meanings": {
+         "th": "นิ้ว",
+         "fr": "doigt",
+         "es": "dedo",
+         "it": "dito",
+         "en": "You point with it"
+        },
+        "id": "en-body-l2-2"
+       },
+       {
+        "text": "arm",
+        "emoji": "💪",
+        "meanings": {
+         "th": "แขน",
+         "fr": "bras",
+         "es": "brazo",
+         "it": "braccio",
+         "en": "It joins your hand to your shoulder"
+        },
+        "id": "en-body-l2-3"
+       },
+       {
+        "text": "tummy",
+        "meanings": {
+         "th": "ท้อง",
+         "fr": "ventre",
+         "es": "barriga",
+         "it": "pancia",
+         "en": "Where your dinner goes"
+        },
+        "id": "en-body-l2-4"
+       },
+       {
+        "text": "leg",
+        "emoji": "🦵",
+        "meanings": {
+         "th": "ขา",
+         "fr": "jambe",
+         "es": "pierna",
+         "it": "gamba",
+         "en": "You stand and walk on two of them"
+        },
+        "id": "en-body-l2-5"
+       },
+       {
+        "text": "foot",
+        "emoji": "🦶",
+        "meanings": {
+         "th": "เท้า",
+         "fr": "pied",
+         "es": "pie",
+         "it": "piede",
+         "en": "It goes inside your shoe"
+        },
+        "id": "en-body-l2-6"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "id": "en-colors",
     "title": {
      "en": "Colours & Shapes",
@@ -1389,6 +1951,300 @@
     ]
    },
    {
+    "id": "en-yummy",
+    "title": {
+     "en": "Fruit, Dinner & Treats",
+     "th": "ผลไม้ อาหาร และขนม",
+     "fr": "Fruits, repas et douceurs",
+     "es": "Fruta, comida y dulces",
+     "it": "Frutta, cena e dolcetti"
+    },
+    "tagline": {
+     "en": "More things worth asking for.",
+     "th": "ของอร่อยที่น่าขอเพิ่ม",
+     "fr": "D’autres bonnes choses à demander.",
+     "es": "Más cosas ricas para pedir.",
+     "it": "Altre cose buone da chiedere."
+    },
+    "extra": true,
+    "lessons": [
+     {
+      "id": "en-yummy-l1",
+      "title": {
+       "en": "Fruit",
+       "th": "ผลไม้",
+       "fr": "Les fruits",
+       "es": "La fruta",
+       "it": "La frutta"
+      },
+      "words": [
+       {
+        "text": "a banana",
+        "emoji": "🍌",
+        "meanings": {
+         "th": "กล้วยหนึ่งลูก",
+         "fr": "une banane",
+         "es": "un plátano",
+         "it": "una banana",
+         "en": "One banana (any banana)"
+        },
+        "accept": {
+         "th": [],
+         "fr": [],
+         "es": [
+          "una banana"
+         ],
+         "it": []
+        },
+        "note": {
+         "th": "ใช้ \"a\" หน้าเสียงพยัญชนะ เช่น a banana",
+         "fr": "« a » devant un son consonne : a banana.",
+         "es": "«a» delante de sonido consonante: a banana.",
+         "it": "«a» davanti a un suono consonantico: a banana.",
+         "en": "\"A\" goes before a consonant sound: a banana."
+        },
+        "id": "en-art-l2-0"
+       },
+       {
+        "text": "an orange",
+        "emoji": "🍊",
+        "meanings": {
+         "th": "ส้มหนึ่งผล",
+         "fr": "une orange",
+         "es": "una naranja",
+         "it": "un’arancia",
+         "en": "One orange (any orange)"
+        },
+        "note": {
+         "th": "ใช้ \"an\" หน้าเสียงสระ: an orange",
+         "fr": "« an » devant un son voyelle : an orange.",
+         "es": "«an» delante de sonido vocal: an orange.",
+         "it": "«an» davanti a un suono vocalico: an orange.",
+         "en": "\"An\" goes before a vowel sound: an orange."
+        },
+        "id": "en-art-l2-1"
+       },
+       {
+        "text": "strawberry",
+        "emoji": "🍓",
+        "meanings": {
+         "th": "สตรอว์เบอร์รี",
+         "fr": "fraise",
+         "es": "fresa",
+         "it": "fragola",
+         "en": "A small red fruit with seeds on the outside"
+        },
+        "id": "en-yummy-l1-2"
+       },
+       {
+        "text": "grapes",
+        "emoji": "🍇",
+        "meanings": {
+         "th": "องุ่น",
+         "fr": "raisin",
+         "es": "uvas",
+         "it": "uva",
+         "en": "Small round fruit that grow in a bunch"
+        },
+        "id": "en-yummy-l1-3"
+       },
+       {
+        "text": "watermelon",
+        "emoji": "🍉",
+        "meanings": {
+         "th": "แตงโม",
+         "fr": "pastèque",
+         "es": "sandía",
+         "it": "anguria",
+         "en": "A big green fruit that is red inside"
+        },
+        "id": "en-yummy-l1-4"
+       },
+       {
+        "text": "pineapple",
+        "emoji": "🍍",
+        "meanings": {
+         "th": "สับปะรด",
+         "fr": "ananas",
+         "es": "piña",
+         "it": "ananas",
+         "en": "A spiky fruit that is yellow inside"
+        },
+        "id": "en-yummy-l1-5"
+       }
+      ]
+     },
+     {
+      "id": "en-yummy-l2",
+      "title": {
+       "en": "Dinner time",
+       "th": "มื้อเย็น",
+       "fr": "À table !",
+       "es": "La hora de cenar",
+       "it": "A cena"
+      },
+      "words": [
+       {
+        "text": "pasta",
+        "emoji": "🍝",
+        "meanings": {
+         "th": "พาสต้า",
+         "fr": "pâtes",
+         "es": "pasta",
+         "it": "pasta",
+         "en": "Italian food like spaghetti"
+        },
+        "id": "en-yummy-l2-0"
+       },
+       {
+        "text": "soup",
+        "emoji": "🍲",
+        "meanings": {
+         "th": "ซุป",
+         "fr": "soupe",
+         "es": "sopa",
+         "it": "zuppa",
+         "en": "Hot food you eat with a spoon"
+        },
+        "id": "en-yummy-l2-1"
+       },
+       {
+        "text": "carrot",
+        "emoji": "🥕",
+        "meanings": {
+         "th": "แครอท",
+         "fr": "carotte",
+         "es": "zanahoria",
+         "it": "carota",
+         "en": "A long orange vegetable"
+        },
+        "id": "en-yummy-l2-2"
+       },
+       {
+        "text": "potato",
+        "emoji": "🥔",
+        "meanings": {
+         "th": "มันฝรั่ง",
+         "fr": "pomme de terre",
+         "es": "patata",
+         "it": "patata",
+         "en": "The vegetable that chips are made from"
+        },
+        "id": "en-yummy-l2-3"
+       },
+       {
+        "text": "tomato",
+        "emoji": "🍅",
+        "meanings": {
+         "th": "มะเขือเทศ",
+         "fr": "tomate",
+         "es": "tomate",
+         "it": "pomodoro",
+         "en": "Round, red and good in a salad"
+        },
+        "id": "en-yummy-l2-4"
+       },
+       {
+        "text": "sweetcorn",
+        "emoji": "🌽",
+        "meanings": {
+         "th": "ข้าวโพด",
+         "fr": "maïs",
+         "es": "maíz",
+         "it": "mais",
+         "en": "Small, yellow and sweet. It grows on a cob"
+        },
+        "id": "en-yummy-l2-5"
+       }
+      ]
+     },
+     {
+      "id": "en-yummy-l3",
+      "title": {
+       "en": "Treats",
+       "th": "ของหวาน",
+       "fr": "Les douceurs",
+       "es": "Los dulces",
+       "it": "I dolcetti"
+      },
+      "words": [
+       {
+        "text": "cake",
+        "emoji": "🍰",
+        "meanings": {
+         "th": "เค้ก",
+         "fr": "gâteau",
+         "es": "tarta",
+         "it": "torta",
+         "en": "You put candles on it for a birthday"
+        },
+        "id": "en-yummy-l3-0"
+       },
+       {
+        "text": "biscuit",
+        "emoji": "🍪",
+        "meanings": {
+         "th": "คุกกี้",
+         "fr": "biscuit",
+         "es": "galleta",
+         "it": "biscotto",
+         "en": "A small, crunchy, sweet snack"
+        },
+        "id": "en-yummy-l3-1"
+       },
+       {
+        "text": "sweet",
+        "emoji": "🍬",
+        "meanings": {
+         "th": "ลูกอม",
+         "fr": "bonbon",
+         "es": "caramelo",
+         "it": "caramella",
+         "en": "A small sugary treat in a wrapper"
+        },
+        "id": "en-yummy-l3-2"
+       },
+       {
+        "text": "chocolate",
+        "emoji": "🍫",
+        "meanings": {
+         "th": "ช็อกโกแลต",
+         "fr": "chocolat",
+         "es": "chocolate",
+         "it": "cioccolato",
+         "en": "A sweet brown treat made from cocoa"
+        },
+        "id": "en-yummy-l3-3"
+       },
+       {
+        "text": "honey",
+        "emoji": "🍯",
+        "meanings": {
+         "th": "น้ำผึ้ง",
+         "fr": "miel",
+         "es": "miel",
+         "it": "miele",
+         "en": "Sweet and sticky. Bees make it"
+        },
+        "id": "en-yummy-l3-4"
+       },
+       {
+        "text": "popcorn",
+        "emoji": "🍿",
+        "meanings": {
+         "th": "ป๊อปคอร์น",
+         "fr": "pop-corn",
+         "es": "palomitas",
+         "it": "popcorn",
+         "en": "A crunchy snack you eat at the cinema"
+        },
+        "id": "en-yummy-l3-5"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "id": "en-phrases",
     "title": {
      "en": "Everyday Phrases",
@@ -1642,6 +2498,201 @@
          ]
         },
         "id": "en-phr-l2-5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "en-clothes",
+    "title": {
+     "en": "Clothes",
+     "th": "เสื้อผ้า",
+     "fr": "Les vêtements",
+     "es": "La ropa",
+     "it": "I vestiti"
+    },
+    "tagline": {
+     "en": "What to wear today.",
+     "th": "วันนี้ใส่อะไรดี",
+     "fr": "Qu’est-ce qu’on met aujourd’hui ?",
+     "es": "¿Qué nos ponemos hoy?",
+     "it": "Cosa ci mettiamo oggi?"
+    },
+    "extra": true,
+    "lessons": [
+     {
+      "id": "en-clothes-l1",
+      "title": {
+       "en": "Getting dressed",
+       "th": "แต่งตัว",
+       "fr": "On s’habille",
+       "es": "A vestirse",
+       "it": "Ci vestiamo"
+      },
+      "words": [
+       {
+        "text": "T-shirt",
+        "emoji": "👕",
+        "meanings": {
+         "th": "เสื้อยืด",
+         "fr": "t-shirt",
+         "es": "camiseta",
+         "it": "maglietta",
+         "en": "A top with short sleeves"
+        },
+        "id": "en-clothes-l1-0"
+       },
+       {
+        "text": "trousers",
+        "emoji": "👖",
+        "meanings": {
+         "th": "กางเกง",
+         "fr": "pantalon",
+         "es": "pantalones",
+         "it": "pantaloni",
+         "en": "They cover both of your legs"
+        },
+        "id": "en-clothes-l1-1"
+       },
+       {
+        "text": "dress",
+        "emoji": "👗",
+        "meanings": {
+         "th": "ชุดกระโปรง",
+         "fr": "robe",
+         "es": "vestido",
+         "it": "vestito",
+         "en": "A top and a skirt in one piece"
+        },
+        "id": "en-clothes-l1-2"
+       },
+       {
+        "text": "socks",
+        "emoji": "🧦",
+        "meanings": {
+         "th": "ถุงเท้า",
+         "fr": "chaussettes",
+         "es": "calcetines",
+         "it": "calzini",
+         "en": "You wear them inside your shoes"
+        },
+        "id": "en-clothes-l1-3"
+       },
+       {
+        "text": "some shoes",
+        "emoji": "👟",
+        "meanings": {
+         "th": "รองเท้าสองสามคู่",
+         "fr": "des chaussures",
+         "es": "unos zapatos",
+         "it": "delle scarpe",
+         "en": "More than one shoe, but not a number"
+        },
+        "note": {
+         "th": "ใช้ \"some\" กับของที่มีหลายชิ้น ไม่ใช้ a/an",
+         "fr": "On utilise « some » pour le pluriel (pas de « a » ni « an »).",
+         "es": "Se usa «some» para el plural (sin «a» ni «an»).",
+         "it": "Si usa «some» per il plurale (senza «a» né «an»).",
+         "en": "Use \"some\" for more than one. No \"a\" or \"an\"."
+        },
+        "id": "en-art-l2-4"
+       },
+       {
+        "text": "cap",
+        "emoji": "🧢",
+        "meanings": {
+         "th": "หมวกแก๊ป",
+         "fr": "casquette",
+         "es": "gorra",
+         "it": "cappellino",
+         "en": "A hat that keeps the sun out of your eyes"
+        },
+        "id": "en-clothes-l1-5"
+       }
+      ]
+     },
+     {
+      "id": "en-clothes-l2",
+      "title": {
+       "en": "A cold day",
+       "th": "วันอากาศหนาว",
+       "fr": "Quand il fait froid",
+       "es": "Un día de frío",
+       "it": "Quando fa freddo"
+      },
+      "words": [
+       {
+        "text": "coat",
+        "emoji": "🧥",
+        "meanings": {
+         "th": "เสื้อกันหนาว",
+         "fr": "manteau",
+         "es": "abrigo",
+         "it": "cappotto",
+         "en": "You wear it outside when it is cold"
+        },
+        "id": "en-clothes-l2-0"
+       },
+       {
+        "text": "scarf",
+        "emoji": "🧣",
+        "meanings": {
+         "th": "ผ้าพันคอ",
+         "fr": "écharpe",
+         "es": "bufanda",
+         "it": "sciarpa",
+         "en": "It keeps your neck warm"
+        },
+        "id": "en-clothes-l2-1"
+       },
+       {
+        "text": "gloves",
+        "emoji": "🧤",
+        "meanings": {
+         "th": "ถุงมือ",
+         "fr": "gants",
+         "es": "guantes",
+         "it": "guanti",
+         "en": "They keep your hands warm"
+        },
+        "id": "en-clothes-l2-2"
+       },
+       {
+        "text": "boots",
+        "emoji": "👢",
+        "meanings": {
+         "th": "รองเท้าบูต",
+         "fr": "bottes",
+         "es": "botas",
+         "it": "stivali",
+         "en": "Tall shoes for mud, rain or snow"
+        },
+        "id": "en-clothes-l2-3"
+       },
+       {
+        "text": "glasses",
+        "emoji": "👓",
+        "meanings": {
+         "th": "แว่นตา",
+         "fr": "lunettes",
+         "es": "gafas",
+         "it": "occhiali",
+         "en": "You wear them to see better"
+        },
+        "id": "en-clothes-l2-4"
+       },
+       {
+        "text": "backpack",
+        "emoji": "🎒",
+        "meanings": {
+         "th": "กระเป๋าเป้",
+         "fr": "sac à dos",
+         "es": "mochila",
+         "it": "zaino",
+         "en": "A bag you carry on your back"
+        },
+        "id": "en-clothes-l2-5"
        }
       ]
      }
@@ -2054,6 +3105,290 @@
          "en": "Not far away"
         },
         "id": "en-pl-l2-5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "en-home",
+    "title": {
+     "en": "Toys & Home",
+     "th": "ของเล่นและบ้าน",
+     "fr": "Jouets et maison",
+     "es": "Juguetes y casa",
+     "it": "Giocattoli e casa"
+    },
+    "tagline": {
+     "en": "Everything within reach at home.",
+     "th": "ของใกล้ตัวในบ้าน",
+     "fr": "Tout ce qu’on touche à la maison.",
+     "es": "Lo que tienes a mano en casa.",
+     "it": "Tutto quello che hai in casa."
+    },
+    "extra": true,
+    "lessons": [
+     {
+      "id": "en-home-l1",
+      "title": {
+       "en": "Toys",
+       "th": "ของเล่น",
+       "fr": "Les jouets",
+       "es": "Los juguetes",
+       "it": "I giocattoli"
+      },
+      "words": [
+       {
+        "text": "ball",
+        "emoji": "⚽",
+        "meanings": {
+         "th": "ลูกบอล",
+         "fr": "balle, ballon",
+         "es": "pelota",
+         "it": "pallone",
+         "en": "You kick it or throw it"
+        },
+        "id": "en-home-l1-0"
+       },
+       {
+        "text": "teddy bear",
+        "emoji": "🧸",
+        "meanings": {
+         "th": "ตุ๊กตาหมี",
+         "fr": "nounours",
+         "es": "osito de peluche",
+         "it": "orsacchiotto",
+         "en": "A soft toy to cuddle"
+        },
+        "id": "en-home-l1-1"
+       },
+       {
+        "text": "doll",
+        "emoji": "🪆",
+        "meanings": {
+         "th": "ตุ๊กตา",
+         "fr": "poupée",
+         "es": "muñeca",
+         "it": "bambola",
+         "en": "A toy that looks like a little person"
+        },
+        "id": "en-home-l1-2"
+       },
+       {
+        "text": "balloon",
+        "emoji": "🎈",
+        "meanings": {
+         "th": "ลูกโป่ง",
+         "fr": "ballon (de fête)",
+         "es": "globo",
+         "it": "palloncino",
+         "en": "It floats on a string and can go pop"
+        },
+        "id": "en-home-l1-3"
+       },
+       {
+        "text": "jigsaw",
+        "emoji": "🧩",
+        "meanings": {
+         "th": "จิ๊กซอว์",
+         "fr": "puzzle",
+         "es": "puzle",
+         "it": "puzzle",
+         "en": "Pieces that fit together to make a picture"
+        },
+        "id": "en-home-l1-4"
+       },
+       {
+        "text": "robot",
+        "emoji": "🤖",
+        "meanings": {
+         "th": "หุ่นยนต์",
+         "fr": "robot",
+         "es": "robot",
+         "it": "robot",
+         "en": "A machine that can move by itself"
+        },
+        "id": "en-home-l1-5"
+       }
+      ]
+     },
+     {
+      "id": "en-home-l2",
+      "title": {
+       "en": "My room",
+       "th": "ห้องของฉัน",
+       "fr": "Ma chambre",
+       "es": "Mi habitación",
+       "it": "La mia stanza"
+      },
+      "words": [
+       {
+        "text": "bed",
+        "emoji": "🛏️",
+        "meanings": {
+         "th": "เตียง",
+         "fr": "lit",
+         "es": "cama",
+         "it": "letto",
+         "en": "You sleep in it"
+        },
+        "id": "en-home-l2-0"
+       },
+       {
+        "text": "door",
+        "emoji": "🚪",
+        "meanings": {
+         "th": "ประตู",
+         "fr": "porte",
+         "es": "puerta",
+         "it": "porta",
+         "en": "You open it to go into a room"
+        },
+        "id": "en-home-l2-1"
+       },
+       {
+        "text": "the window",
+        "emoji": "🪟",
+        "meanings": {
+         "th": "หน้าต่างบานนั้น",
+         "fr": "la fenêtre",
+         "es": "la ventana",
+         "it": "la finestra",
+         "en": "The window we are talking about"
+        },
+        "id": "en-art-l1-4"
+       },
+       {
+        "text": "chair",
+        "emoji": "🪑",
+        "meanings": {
+         "th": "เก้าอี้",
+         "fr": "chaise",
+         "es": "silla",
+         "it": "sedia",
+         "en": "You sit on it"
+        },
+        "id": "en-home-l2-3"
+       },
+       {
+        "text": "light",
+        "emoji": "💡",
+        "meanings": {
+         "th": "ไฟ",
+         "fr": "lumière",
+         "es": "luz",
+         "it": "luce",
+         "en": "You switch it on when it is dark"
+        },
+        "id": "en-home-l2-4"
+       },
+       {
+        "text": "the book",
+        "emoji": "📖",
+        "meanings": {
+         "th": "หนังสือเล่มนั้น",
+         "fr": "le livre",
+         "es": "el libro",
+         "it": "il libro",
+         "en": "The book we are talking about"
+        },
+        "id": "en-art-l1-3"
+       },
+       {
+        "text": "key",
+        "emoji": "🔑",
+        "meanings": {
+         "th": "กุญแจ",
+         "fr": "clé",
+         "es": "llave",
+         "it": "chiave",
+         "en": "It opens a lock"
+        },
+        "id": "en-home-l2-6"
+       }
+      ]
+     },
+     {
+      "id": "en-home-l3",
+      "title": {
+       "en": "Bathroom & kitchen",
+       "th": "ห้องน้ำและห้องครัว",
+       "fr": "Salle de bains et cuisine",
+       "es": "El baño y la cocina",
+       "it": "Bagno e cucina"
+      },
+      "words": [
+       {
+        "text": "bath",
+        "emoji": "🛁",
+        "meanings": {
+         "th": "อ่างอาบน้ำ",
+         "fr": "baignoire",
+         "es": "bañera",
+         "it": "vasca",
+         "en": "You fill it with water and get in to wash"
+        },
+        "id": "en-home-l3-0"
+       },
+       {
+        "text": "toilet",
+        "emoji": "🚽",
+        "meanings": {
+         "th": "ห้องน้ำ",
+         "fr": "toilettes",
+         "es": "baño",
+         "it": "bagno",
+         "en": "The little room you visit when you need a wee"
+        },
+        "id": "en-home-l3-1"
+       },
+       {
+        "text": "soap",
+        "emoji": "🧼",
+        "meanings": {
+         "th": "สบู่",
+         "fr": "savon",
+         "es": "jabón",
+         "it": "sapone",
+         "en": "You wash your hands with it"
+        },
+        "id": "en-home-l3-2"
+       },
+       {
+        "text": "toothbrush",
+        "emoji": "🪥",
+        "meanings": {
+         "th": "แปรงสีฟัน",
+         "fr": "brosse à dents",
+         "es": "cepillo de dientes",
+         "it": "spazzolino",
+         "en": "You clean your teeth with it"
+        },
+        "id": "en-home-l3-3"
+       },
+       {
+        "text": "plate",
+        "emoji": "🍽️",
+        "meanings": {
+         "th": "จาน",
+         "fr": "assiette",
+         "es": "plato",
+         "it": "piatto",
+         "en": "You put your dinner on it"
+        },
+        "id": "en-home-l3-4"
+       },
+       {
+        "text": "spoon",
+        "emoji": "🥄",
+        "meanings": {
+         "th": "ช้อน",
+         "fr": "cuillère",
+         "es": "cuchara",
+         "it": "cucchiaio",
+         "en": "You eat soup with it"
+        },
+        "id": "en-home-l3-5"
        }
       ]
      }
@@ -2616,6 +3951,194 @@
          "en": "A journey by plane"
         },
         "id": "en-trv-l2-5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "en-outside",
+    "title": {
+     "en": "Outside",
+     "th": "ข้างนอก",
+     "fr": "Dehors",
+     "es": "Ahí fuera",
+     "it": "Là fuori"
+    },
+    "tagline": {
+     "en": "Look up, look round, watch it go.",
+     "th": "มองฟ้า มองรอบตัว แล้วดูมันแล่นไป",
+     "fr": "Regarde le ciel, regarde autour de toi.",
+     "es": "Mira al cielo y mira a tu alrededor.",
+     "it": "Guarda il cielo e guardati intorno."
+    },
+    "extra": true,
+    "lessons": [
+     {
+      "id": "en-outside-l1",
+      "title": {
+       "en": "Nature",
+       "th": "ธรรมชาติ",
+       "fr": "La nature",
+       "es": "La naturaleza",
+       "it": "La natura"
+      },
+      "words": [
+       {
+        "text": "sun",
+        "emoji": "🌞",
+        "meanings": {
+         "th": "พระอาทิตย์",
+         "fr": "soleil",
+         "es": "sol",
+         "it": "sole",
+         "en": "It shines in the daytime"
+        },
+        "id": "en-outside-l1-0"
+       },
+       {
+        "text": "moon",
+        "emoji": "🌙",
+        "meanings": {
+         "th": "พระจันทร์",
+         "fr": "lune",
+         "es": "luna",
+         "it": "luna",
+         "en": "It shines at night"
+        },
+        "id": "en-outside-l1-1"
+       },
+       {
+        "text": "tree",
+        "emoji": "🌳",
+        "meanings": {
+         "th": "ต้นไม้",
+         "fr": "arbre",
+         "es": "árbol",
+         "it": "albero",
+         "en": "A tall plant with branches and leaves"
+        },
+        "id": "en-outside-l1-2"
+       },
+       {
+        "text": "flower",
+        "emoji": "🌼",
+        "meanings": {
+         "th": "ดอกไม้",
+         "fr": "fleur",
+         "es": "flor",
+         "it": "fiore",
+         "en": "The colourful part of a plant"
+        },
+        "id": "en-outside-l1-3"
+       },
+       {
+        "text": "rainbow",
+        "emoji": "🌈",
+        "meanings": {
+         "th": "รุ้ง",
+         "fr": "arc-en-ciel",
+         "es": "arcoíris",
+         "it": "arcobaleno",
+         "en": "Seven colours in the sky after rain"
+        },
+        "id": "en-outside-l1-4"
+       },
+       {
+        "text": "mountain",
+        "emoji": "⛰️",
+        "meanings": {
+         "th": "ภูเขา",
+         "fr": "montagne",
+         "es": "montaña",
+         "it": "montagna",
+         "en": "Much higher than a hill"
+        },
+        "id": "en-outside-l1-5"
+       }
+      ]
+     },
+     {
+      "id": "en-outside-l2",
+      "title": {
+       "en": "Things that go",
+       "th": "ยานพาหนะ",
+       "fr": "Ça roule et ça vole",
+       "es": "Vehículos",
+       "it": "Veicoli"
+      },
+      "words": [
+       {
+        "text": "motorbike",
+        "emoji": "🏍️",
+        "meanings": {
+         "th": "มอเตอร์ไซค์",
+         "fr": "moto",
+         "es": "moto",
+         "it": "moto",
+         "en": "Two wheels and a loud engine"
+        },
+        "id": "en-outside-l2-0"
+       },
+       {
+        "text": "fire engine",
+        "emoji": "🚒",
+        "meanings": {
+         "th": "รถดับเพลิง",
+         "fr": "camion de pompiers",
+         "es": "camión de bomberos",
+         "it": "camion dei pompieri",
+         "en": "Firefighters race to a fire in it"
+        },
+        "id": "en-outside-l2-1"
+       },
+       {
+        "text": "ambulance",
+        "emoji": "🚑",
+        "meanings": {
+         "th": "รถพยาบาล",
+         "fr": "ambulance",
+         "es": "ambulancia",
+         "it": "ambulanza",
+         "en": "It takes ill people to hospital"
+        },
+        "id": "en-outside-l2-2"
+       },
+       {
+        "text": "tractor",
+        "emoji": "🚜",
+        "meanings": {
+         "th": "รถแทรกเตอร์",
+         "fr": "tracteur",
+         "es": "tractor",
+         "it": "trattore",
+         "en": "A farm vehicle with huge back wheels"
+        },
+        "id": "en-outside-l2-3"
+       },
+       {
+        "text": "helicopter",
+        "emoji": "🚁",
+        "meanings": {
+         "th": "เฮลิคอปเตอร์",
+         "fr": "hélicoptère",
+         "es": "helicóptero",
+         "it": "elicottero",
+         "en": "It flies with blades that spin on top"
+        },
+        "id": "en-outside-l2-4"
+       },
+       {
+        "text": "rocket",
+        "emoji": "🚀",
+        "meanings": {
+         "th": "จรวด",
+         "fr": "fusée",
+         "es": "cohete",
+         "it": "razzo",
+         "en": "It flies up into space"
+        },
+        "id": "en-outside-l2-5"
        }
       ]
      }
@@ -3398,6 +4921,276 @@
          ]
         },
         "id": "en-feel-l2-5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "en-actions",
+    "title": {
+     "en": "Doing Words",
+     "th": "คำกริยา",
+     "fr": "Les actions",
+     "es": "Las acciones",
+     "it": "Le azioni"
+    },
+    "tagline": {
+     "en": "Run, jump, laugh, hug.",
+     "th": "วิ่ง กระโดด หัวเราะ กอด",
+     "fr": "Courir, sauter, rire, faire un câlin.",
+     "es": "Correr, saltar, reír, abrazar.",
+     "it": "Correre, saltare, ridere, abbracciare."
+    },
+    "extra": true,
+    "lessons": [
+     {
+      "id": "en-actions-l1",
+      "title": {
+       "en": "On the move",
+       "th": "เคลื่อนไหว",
+       "fr": "En mouvement",
+       "es": "En movimiento",
+       "it": "In movimento"
+      },
+      "words": [
+       {
+        "text": "run",
+        "emoji": "🏃",
+        "meanings": {
+         "th": "วิ่ง",
+         "fr": "courir",
+         "es": "correr",
+         "it": "correre",
+         "en": "To go fast on your feet"
+        },
+        "id": "en-actions-l1-0"
+       },
+       {
+        "text": "walk",
+        "emoji": "🚶",
+        "meanings": {
+         "th": "เดิน",
+         "fr": "marcher",
+         "es": "caminar",
+         "it": "camminare",
+         "en": "To go along on your feet, not too fast"
+        },
+        "id": "en-actions-l1-1"
+       },
+       {
+        "text": "jump",
+        "meanings": {
+         "th": "กระโดด",
+         "fr": "sauter",
+         "es": "saltar",
+         "it": "saltare",
+         "en": "To push off the ground into the air"
+        },
+        "id": "en-actions-l1-2"
+       },
+       {
+        "text": "swim",
+        "emoji": "🏊",
+        "meanings": {
+         "th": "ว่ายน้ำ",
+         "fr": "nager",
+         "es": "nadar",
+         "it": "nuotare",
+         "en": "To move along in the water"
+        },
+        "id": "en-actions-l1-3"
+       },
+       {
+        "text": "dance",
+        "emoji": "💃",
+        "meanings": {
+         "th": "เต้น",
+         "fr": "danser",
+         "es": "bailar",
+         "it": "ballare",
+         "en": "To move to the music"
+        },
+        "id": "en-actions-l1-4"
+       },
+       {
+        "text": "climb",
+        "emoji": "🧗",
+        "meanings": {
+         "th": "ปีน",
+         "fr": "grimper",
+         "es": "trepar",
+         "it": "arrampicarsi",
+         "en": "To go up with your hands and feet"
+        },
+        "id": "en-actions-l1-5"
+       }
+      ]
+     },
+     {
+      "id": "en-actions-l2",
+      "title": {
+       "en": "Every day",
+       "th": "ทุก ๆ วัน",
+       "fr": "Tous les jours",
+       "es": "Todos los días",
+       "it": "Ogni giorno"
+      },
+      "words": [
+       {
+        "text": "eat",
+        "emoji": "🍴",
+        "meanings": {
+         "th": "กิน",
+         "fr": "manger",
+         "es": "comer",
+         "it": "mangiare",
+         "en": "To put food in your mouth and swallow it"
+        },
+        "id": "en-actions-l2-0"
+       },
+       {
+        "text": "drink",
+        "emoji": "🥤",
+        "meanings": {
+         "th": "ดื่ม",
+         "fr": "boire",
+         "es": "beber",
+         "it": "bere",
+         "en": "What you do with water, milk or juice"
+        },
+        "id": "en-actions-l2-1"
+       },
+       {
+        "text": "sleep",
+        "emoji": "😴",
+        "meanings": {
+         "th": "=rtn-l1-5",
+         "fr": "dormir",
+         "es": "dormir",
+         "it": "dormire",
+         "en": "To rest all night with your eyes closed"
+        },
+        "id": "en-actions-l2-2"
+       },
+       {
+        "text": "play",
+        "emoji": "🛝",
+        "meanings": {
+         "th": "เล่น",
+         "fr": "jouer",
+         "es": "jugar",
+         "it": "giocare",
+         "en": "To have fun with toys or friends"
+        },
+        "id": "en-actions-l2-3"
+       },
+       {
+        "text": "sit",
+        "meanings": {
+         "th": "นั่ง",
+         "fr": "s'asseoir",
+         "es": "sentarse",
+         "it": "sedersi",
+         "en": "To rest your bottom on a chair"
+        },
+        "id": "en-actions-l2-4"
+       },
+       {
+        "text": "look",
+        "emoji": "👀",
+        "meanings": {
+         "th": "ดู",
+         "fr": "regarder",
+         "es": "mirar",
+         "it": "guardare",
+         "en": "To use your eyes"
+        },
+        "id": "en-actions-l2-5"
+       }
+      ]
+     },
+     {
+      "id": "en-actions-l3",
+      "title": {
+       "en": "Songs, pictures & cuddles",
+       "th": "ร้องเพลง วาดรูป และกอด",
+       "fr": "Chansons, dessins et câlins",
+       "es": "Canciones, dibujos y abrazos",
+       "it": "Canzoni, disegni e abbracci"
+      },
+      "words": [
+       {
+        "text": "sing",
+        "emoji": "🎤",
+        "meanings": {
+         "th": "ร้องเพลง",
+         "fr": "chanter",
+         "es": "cantar",
+         "it": "cantare",
+         "en": "To make music with your voice"
+        },
+        "id": "en-actions-l3-0"
+       },
+       {
+        "text": "draw",
+        "emoji": "🖍️",
+        "meanings": {
+         "th": "วาดรูป",
+         "fr": "dessiner",
+         "es": "dibujar",
+         "it": "disegnare",
+         "en": "To make a picture with a pencil"
+        },
+        "id": "en-actions-l3-1"
+       },
+       {
+        "text": "read",
+        "emoji": "📚",
+        "meanings": {
+         "th": "อ่าน",
+         "fr": "lire",
+         "es": "leer",
+         "it": "leggere",
+         "en": "What you do with a book"
+        },
+        "id": "en-actions-l3-2"
+       },
+       {
+        "text": "laugh",
+        "emoji": "😂",
+        "meanings": {
+         "th": "หัวเราะ",
+         "fr": "rire",
+         "es": "reír",
+         "it": "ridere",
+         "en": "What you do when something is funny"
+        },
+        "id": "en-actions-l3-3"
+       },
+       {
+        "text": "cry",
+        "emoji": "😭",
+        "meanings": {
+         "th": "ร้องไห้",
+         "fr": "pleurer",
+         "es": "llorar",
+         "it": "piangere",
+         "en": "What you do when you are very sad"
+        },
+        "id": "en-actions-l3-4"
+       },
+       {
+        "text": "hug",
+        "emoji": "🤗",
+        "meanings": {
+         "th": "กอด",
+         "fr": "faire un câlin",
+         "es": "abrazar",
+         "it": "abbracciare",
+         "en": "To put your arms round someone you love"
+        },
+        "id": "en-actions-l3-5"
        }
       ]
      }
