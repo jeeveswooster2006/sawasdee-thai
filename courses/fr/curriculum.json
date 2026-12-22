@@ -148,6 +148,282 @@
     ]
    },
    {
+    "id": "fr-animals",
+    "title": "Animals",
+    "tagline": "Pets, farm friends and a few wild ones.",
+    "extra": true,
+    "lessons": [
+     {
+      "id": "fr-animals-l1",
+      "title": "Pets",
+      "words": [
+       {
+        "id": "fr-gen-l1-0",
+        "text": "le chien",
+        "en": "The dog",
+        "accept": [
+         "dog"
+        ],
+        "emoji": "🐶"
+       },
+       {
+        "id": "fr-gen-l1-1",
+        "text": "le chat",
+        "en": "The cat",
+        "accept": [
+         "cat"
+        ],
+        "emoji": "🐱",
+        "note": "The t is silent: sha."
+       },
+       {
+        "id": "fr-animals-l1-2",
+        "text": "le lapin",
+        "en": "Rabbit",
+        "accept": [
+         "rabbit",
+         "a rabbit",
+         "bunny"
+        ],
+        "emoji": "🐰"
+       },
+       {
+        "id": "fr-animals-l1-3",
+        "text": "la souris",
+        "en": "Mouse",
+        "accept": [
+         "mouse",
+         "a mouse"
+        ],
+        "emoji": "🐭",
+        "note": "One mouse or ten, it is still written souris."
+       },
+       {
+        "id": "fr-animals-l1-4",
+        "text": "l'oiseau",
+        "en": "Bird",
+        "accept": [
+         "bird",
+         "a bird"
+        ],
+        "emoji": "🐦"
+       },
+       {
+        "id": "fr-animals-l1-5",
+        "text": "la tortue",
+        "en": "Tortoise",
+        "accept": [
+         "tortoise",
+         "a tortoise",
+         "turtle"
+        ],
+        "emoji": "🐢"
+       }
+      ]
+     },
+     {
+      "id": "fr-animals-l2",
+      "title": "On the farm",
+      "words": [
+       {
+        "id": "fr-animals-l2-0",
+        "text": "la vache",
+        "en": "Cow",
+        "accept": [
+         "cow",
+         "a cow"
+        ],
+        "emoji": "🐮"
+       },
+       {
+        "id": "fr-animals-l2-1",
+        "text": "le cochon",
+        "en": "Pig",
+        "accept": [
+         "pig",
+         "a pig"
+        ],
+        "emoji": "🐷"
+       },
+       {
+        "id": "fr-animals-l2-2",
+        "text": "le cheval",
+        "en": "Horse",
+        "accept": [
+         "horse",
+         "a horse"
+        ],
+        "emoji": "🐴"
+       },
+       {
+        "id": "fr-animals-l2-3",
+        "text": "le mouton",
+        "en": "Sheep",
+        "accept": [
+         "sheep",
+         "a sheep"
+        ],
+        "emoji": "🐑"
+       },
+       {
+        "id": "fr-animals-l2-4",
+        "text": "le canard",
+        "en": "Duck",
+        "accept": [
+         "duck",
+         "a duck"
+        ],
+        "emoji": "🦆"
+       },
+       {
+        "id": "fr-animals-l2-5",
+        "text": "la poule",
+        "en": "Hen",
+        "accept": [
+         "hen",
+         "a hen",
+         "chicken"
+        ],
+        "emoji": "🐔"
+       }
+      ]
+     },
+     {
+      "id": "fr-animals-l3",
+      "title": "Wild animals",
+      "words": [
+       {
+        "id": "fr-animals-l3-0",
+        "text": "l'éléphant",
+        "en": "Elephant",
+        "accept": [
+         "elephant",
+         "an elephant"
+        ],
+        "emoji": "🐘"
+       },
+       {
+        "id": "fr-animals-l3-1",
+        "text": "le lion",
+        "en": "Lion",
+        "accept": [
+         "lion",
+         "a lion"
+        ],
+        "emoji": "🦁"
+       },
+       {
+        "id": "fr-animals-l3-2",
+        "text": "le tigre",
+        "en": "Tiger",
+        "accept": [
+         "tiger",
+         "a tiger"
+        ],
+        "emoji": "🐯"
+       },
+       {
+        "id": "fr-animals-l3-3",
+        "text": "le singe",
+        "en": "Monkey",
+        "accept": [
+         "monkey",
+         "a monkey"
+        ],
+        "emoji": "🐵"
+       },
+       {
+        "id": "fr-animals-l3-4",
+        "text": "l'ours",
+        "en": "Bear",
+        "accept": [
+         "bear",
+         "a bear"
+        ],
+        "emoji": "🐻",
+        "note": "Say the s at the end: “oorss”."
+       },
+       {
+        "id": "fr-animals-l3-5",
+        "text": "le serpent",
+        "en": "Snake",
+        "accept": [
+         "snake",
+         "a snake"
+        ],
+        "emoji": "🐍"
+       }
+      ]
+     },
+     {
+      "id": "fr-animals-l4",
+      "title": "Little creatures",
+      "words": [
+       {
+        "id": "fr-animals-l4-0",
+        "text": "le papillon",
+        "en": "Butterfly",
+        "accept": [
+         "butterfly",
+         "a butterfly"
+        ],
+        "emoji": "🦋"
+       },
+       {
+        "id": "fr-animals-l4-1",
+        "text": "l'abeille",
+        "en": "Bee",
+        "accept": [
+         "bee",
+         "a bee"
+        ],
+        "emoji": "🐝"
+       },
+       {
+        "id": "fr-animals-l4-2",
+        "text": "la fourmi",
+        "en": "Ant",
+        "accept": [
+         "ant",
+         "an ant"
+        ],
+        "emoji": "🐜"
+       },
+       {
+        "id": "fr-animals-l4-3",
+        "text": "l'araignée",
+        "en": "Spider",
+        "accept": [
+         "spider",
+         "a spider"
+        ],
+        "emoji": "🕷️"
+       },
+       {
+        "id": "fr-animals-l4-4",
+        "text": "la grenouille",
+        "en": "Frog",
+        "accept": [
+         "frog",
+         "a frog"
+        ],
+        "emoji": "🐸"
+       },
+       {
+        "id": "fr-animals-l4-5",
+        "text": "l'escargot",
+        "en": "Snail",
+        "accept": [
+         "snail",
+         "a snail"
+        ],
+        "emoji": "🐌"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "id": "fr-numbers1",
     "title": "Numbers 1–10",
     "tagline": "Count on your fingers together.",
@@ -509,6 +785,159 @@
     ]
    },
    {
+    "id": "fr-body",
+    "title": "My Body",
+    "tagline": "From your nose to your toes.",
+    "extra": true,
+    "lessons": [
+     {
+      "id": "fr-body-l1",
+      "title": "My face",
+      "words": [
+       {
+        "id": "fr-body-l1-0",
+        "text": "l'œil",
+        "en": "Eye",
+        "accept": [
+         "eye",
+         "an eye",
+         "eyes"
+        ],
+        "emoji": "👁️",
+        "note": "One eye is l'œil, but two eyes are les yeux."
+       },
+       {
+        "id": "fr-body-l1-1",
+        "text": "l'oreille",
+        "en": "Ear",
+        "accept": [
+         "ear",
+         "an ear",
+         "ears"
+        ],
+        "emoji": "👂"
+       },
+       {
+        "id": "fr-body-l1-2",
+        "text": "le nez",
+        "en": "Nose",
+        "accept": [
+         "nose",
+         "a nose"
+        ],
+        "emoji": "👃"
+       },
+       {
+        "id": "fr-body-l1-3",
+        "text": "la bouche",
+        "en": "Mouth",
+        "accept": [
+         "mouth",
+         "a mouth"
+        ],
+        "emoji": "👄"
+       },
+       {
+        "id": "fr-body-l1-4",
+        "text": "la dent",
+        "en": "Tooth",
+        "accept": [
+         "tooth",
+         "a tooth",
+         "teeth"
+        ],
+        "emoji": "🦷"
+       },
+       {
+        "id": "fr-body-l1-5",
+        "text": "les cheveux",
+        "en": "Hair",
+        "emoji": "💇",
+        "note": "French counts hairs: les cheveux is always plural."
+       }
+      ]
+     },
+     {
+      "id": "fr-body-l2",
+      "title": "Head to toe",
+      "words": [
+       {
+        "id": "fr-body-l2-0",
+        "text": "la tête",
+        "en": "Head",
+        "accept": [
+         "head",
+         "a head"
+        ],
+        "emoji": "🙂"
+       },
+       {
+        "id": "fr-body-l2-1",
+        "text": "la main",
+        "en": "Hand",
+        "accept": [
+         "hand",
+         "a hand",
+         "hands"
+        ],
+        "emoji": "✋"
+       },
+       {
+        "id": "fr-body-l2-2",
+        "text": "le doigt",
+        "en": "Finger",
+        "accept": [
+         "finger",
+         "a finger"
+        ],
+        "emoji": "☝️"
+       },
+       {
+        "id": "fr-body-l2-3",
+        "text": "le bras",
+        "en": "Arm",
+        "accept": [
+         "arm",
+         "an arm"
+        ],
+        "emoji": "💪"
+       },
+       {
+        "id": "fr-body-l2-4",
+        "text": "le ventre",
+        "en": "Tummy",
+        "accept": [
+         "tummy",
+         "stomach",
+         "belly"
+        ]
+       },
+       {
+        "id": "fr-body-l2-5",
+        "text": "la jambe",
+        "en": "Leg",
+        "accept": [
+         "leg",
+         "a leg"
+        ],
+        "emoji": "🦵"
+       },
+       {
+        "id": "fr-body-l2-6",
+        "text": "le pied",
+        "en": "Foot",
+        "accept": [
+         "foot",
+         "a foot",
+         "feet"
+        ],
+        "emoji": "🦶"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "id": "fr-colors",
     "title": "Colours & Shapes",
     "tagline": "The colour usually comes after the thing: une voiture rouge, a red car.",
@@ -720,6 +1149,198 @@
     ]
    },
    {
+    "id": "fr-yummy",
+    "title": "Fruit, Dinner & Treats",
+    "tagline": "More things worth asking for.",
+    "extra": true,
+    "lessons": [
+     {
+      "id": "fr-yummy-l1",
+      "title": "Fruit",
+      "words": [
+       {
+        "id": "fr-gen-l2-0",
+        "text": "une banane",
+        "en": "A banana",
+        "accept": [
+         "banana"
+        ],
+        "emoji": "🍌"
+       },
+       {
+        "id": "fr-gen-l2-1",
+        "text": "une orange",
+        "en": "An orange",
+        "accept": [
+         "orange"
+        ],
+        "emoji": "🍊"
+       },
+       {
+        "id": "fr-yummy-l1-2",
+        "text": "la fraise",
+        "en": "Strawberry",
+        "accept": [
+         "strawberry",
+         "a strawberry"
+        ],
+        "emoji": "🍓"
+       },
+       {
+        "id": "fr-yummy-l1-3",
+        "text": "le raisin",
+        "en": "Grapes",
+        "accept": [
+         "grapes",
+         "grape"
+        ],
+        "emoji": "🍇",
+        "note": "Le raisin means fresh grapes. Dried raisins are des raisins secs."
+       },
+       {
+        "id": "fr-yummy-l1-4",
+        "text": "la pastèque",
+        "en": "Watermelon",
+        "accept": [
+         "watermelon",
+         "a watermelon"
+        ],
+        "emoji": "🍉"
+       },
+       {
+        "id": "fr-yummy-l1-5",
+        "text": "l'ananas",
+        "en": "Pineapple",
+        "accept": [
+         "pineapple",
+         "a pineapple"
+        ],
+        "emoji": "🍍"
+       }
+      ]
+     },
+     {
+      "id": "fr-yummy-l2",
+      "title": "Dinner time",
+      "words": [
+       {
+        "id": "fr-yummy-l2-0",
+        "text": "les pâtes",
+        "en": "Pasta",
+        "accept": [
+         "pasta",
+         "spaghetti"
+        ],
+        "emoji": "🍝"
+       },
+       {
+        "id": "fr-yummy-l2-1",
+        "text": "la soupe",
+        "en": "Soup",
+        "emoji": "🍲"
+       },
+       {
+        "id": "fr-yummy-l2-2",
+        "text": "la carotte",
+        "en": "Carrot",
+        "accept": [
+         "carrot",
+         "a carrot"
+        ],
+        "emoji": "🥕"
+       },
+       {
+        "id": "fr-yummy-l2-3",
+        "text": "la pomme de terre",
+        "en": "Potato",
+        "accept": [
+         "potato",
+         "a potato"
+        ],
+        "emoji": "🥔",
+        "note": "Word for word: “apple of the earth”."
+       },
+       {
+        "id": "fr-yummy-l2-4",
+        "text": "la tomate",
+        "en": "Tomato",
+        "accept": [
+         "tomato",
+         "a tomato"
+        ],
+        "emoji": "🍅"
+       },
+       {
+        "id": "fr-yummy-l2-5",
+        "text": "le maïs",
+        "en": "Sweetcorn",
+        "accept": [
+         "sweetcorn",
+         "corn"
+        ],
+        "emoji": "🌽"
+       }
+      ]
+     },
+     {
+      "id": "fr-yummy-l3",
+      "title": "Treats",
+      "words": [
+       {
+        "id": "fr-yummy-l3-0",
+        "text": "le gâteau",
+        "en": "Cake",
+        "accept": [
+         "cake",
+         "a cake"
+        ],
+        "emoji": "🍰"
+       },
+       {
+        "id": "fr-yummy-l3-1",
+        "text": "le biscuit",
+        "en": "Biscuit",
+        "accept": [
+         "biscuit",
+         "a biscuit",
+         "cookie"
+        ],
+        "emoji": "🍪"
+       },
+       {
+        "id": "fr-yummy-l3-2",
+        "text": "le bonbon",
+        "en": "Sweet",
+        "accept": [
+         "sweet",
+         "a sweet",
+         "candy"
+        ],
+        "emoji": "🍬"
+       },
+       {
+        "id": "fr-yummy-l3-3",
+        "text": "le chocolat",
+        "en": "Chocolate",
+        "emoji": "🍫"
+       },
+       {
+        "id": "fr-yummy-l3-4",
+        "text": "le miel",
+        "en": "Honey",
+        "emoji": "🍯"
+       },
+       {
+        "id": "fr-yummy-l3-5",
+        "text": "le pop-corn",
+        "en": "Popcorn",
+        "emoji": "🍿"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "id": "fr-phrases",
     "title": "Everyday Phrases",
     "tagline": "Small words that unlock real conversations.",
@@ -825,6 +1446,150 @@
          "how many"
         ],
         "emoji": "💰"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fr-clothes",
+    "title": "Clothes",
+    "tagline": "What to wear today.",
+    "extra": true,
+    "lessons": [
+     {
+      "id": "fr-clothes-l1",
+      "title": "Getting dressed",
+      "words": [
+       {
+        "id": "fr-clothes-l1-0",
+        "text": "le t-shirt",
+        "en": "T-shirt",
+        "accept": [
+         "t-shirt",
+         "a t-shirt",
+         "tee shirt",
+         "shirt",
+         "top"
+        ],
+        "emoji": "👕"
+       },
+       {
+        "id": "fr-clothes-l1-1",
+        "text": "le pantalon",
+        "en": "Trousers",
+        "accept": [
+         "trousers",
+         "pants"
+        ],
+        "emoji": "👖"
+       },
+       {
+        "id": "fr-clothes-l1-2",
+        "text": "la robe",
+        "en": "Dress",
+        "accept": [
+         "dress",
+         "a dress"
+        ],
+        "emoji": "👗"
+       },
+       {
+        "id": "fr-clothes-l1-3",
+        "text": "les chaussettes",
+        "en": "Socks",
+        "accept": [
+         "socks",
+         "sock"
+        ],
+        "emoji": "🧦"
+       },
+       {
+        "id": "fr-gen-l2-4",
+        "text": "des chaussures",
+        "en": "Some shoes",
+        "accept": [
+         "shoes"
+        ],
+        "emoji": "👟",
+        "note": "Des means 'some' for more than one thing."
+       },
+       {
+        "id": "fr-clothes-l1-5",
+        "text": "la casquette",
+        "en": "Cap",
+        "accept": [
+         "cap",
+         "a cap",
+         "hat",
+         "a hat"
+        ],
+        "emoji": "🧢"
+       }
+      ]
+     },
+     {
+      "id": "fr-clothes-l2",
+      "title": "A cold day",
+      "words": [
+       {
+        "id": "fr-clothes-l2-0",
+        "text": "le manteau",
+        "en": "Coat",
+        "accept": [
+         "coat",
+         "a coat",
+         "jacket"
+        ],
+        "emoji": "🧥"
+       },
+       {
+        "id": "fr-clothes-l2-1",
+        "text": "l'écharpe",
+        "en": "Scarf",
+        "accept": [
+         "scarf",
+         "a scarf"
+        ],
+        "emoji": "🧣"
+       },
+       {
+        "id": "fr-clothes-l2-2",
+        "text": "les gants",
+        "en": "Gloves",
+        "accept": [
+         "gloves",
+         "glove"
+        ],
+        "emoji": "🧤"
+       },
+       {
+        "id": "fr-clothes-l2-3",
+        "text": "les bottes",
+        "en": "Boots",
+        "accept": [
+         "boots",
+         "boot"
+        ],
+        "emoji": "👢"
+       },
+       {
+        "id": "fr-clothes-l2-4",
+        "text": "les lunettes",
+        "en": "Glasses",
+        "emoji": "👓"
+       },
+       {
+        "id": "fr-clothes-l2-5",
+        "text": "le sac à dos",
+        "en": "Backpack",
+        "accept": [
+         "backpack",
+         "a backpack",
+         "rucksack",
+         "school bag"
+        ],
+        "emoji": "🎒"
        }
       ]
      }
@@ -1028,6 +1793,224 @@
          "nearby"
         ],
         "emoji": "🤏"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fr-home",
+    "title": "Toys & Home",
+    "tagline": "Everything within reach at home.",
+    "extra": true,
+    "lessons": [
+     {
+      "id": "fr-home-l1",
+      "title": "Toys",
+      "words": [
+       {
+        "id": "fr-home-l1-0",
+        "text": "la balle",
+        "en": "Ball",
+        "accept": [
+         "ball",
+         "a ball"
+        ],
+        "emoji": "🎾",
+        "note": "A small ball is la balle; a big one, like a football, is le ballon."
+       },
+       {
+        "id": "fr-home-l1-1",
+        "text": "le nounours",
+        "en": "Teddy bear",
+        "accept": [
+         "teddy bear",
+         "teddy",
+         "a teddy"
+        ],
+        "emoji": "🧸"
+       },
+       {
+        "id": "fr-home-l1-2",
+        "text": "la poupée",
+        "en": "Doll",
+        "accept": [
+         "doll",
+         "a doll"
+        ],
+        "emoji": "🪆"
+       },
+       {
+        "id": "fr-home-l1-3",
+        "text": "le ballon",
+        "en": "Balloon",
+        "accept": [
+         "balloon",
+         "a balloon"
+        ],
+        "emoji": "🎈",
+        "note": "Le ballon is a party balloon and a football."
+       },
+       {
+        "id": "fr-home-l1-4",
+        "text": "le puzzle",
+        "en": "Jigsaw",
+        "accept": [
+         "jigsaw",
+         "a jigsaw",
+         "puzzle",
+         "jigsaw puzzle"
+        ],
+        "emoji": "🧩"
+       },
+       {
+        "id": "fr-home-l1-5",
+        "text": "le robot",
+        "en": "Robot",
+        "accept": [
+         "robot",
+         "a robot"
+        ],
+        "emoji": "🤖"
+       }
+      ]
+     },
+     {
+      "id": "fr-home-l2",
+      "title": "My room",
+      "words": [
+       {
+        "id": "fr-home-l2-0",
+        "text": "le lit",
+        "en": "Bed",
+        "accept": [
+         "bed",
+         "a bed"
+        ],
+        "emoji": "🛏️"
+       },
+       {
+        "id": "fr-home-l2-1",
+        "text": "la porte",
+        "en": "Door",
+        "accept": [
+         "door",
+         "a door"
+        ],
+        "emoji": "🚪"
+       },
+       {
+        "id": "fr-gen-l1-4",
+        "text": "la fenêtre",
+        "en": "The window",
+        "accept": [
+         "window"
+        ],
+        "emoji": "🪟"
+       },
+       {
+        "id": "fr-gen-l2-3",
+        "text": "une chaise",
+        "en": "A chair",
+        "accept": [
+         "chair"
+        ],
+        "emoji": "🪑"
+       },
+       {
+        "id": "fr-home-l2-4",
+        "text": "la lumière",
+        "en": "Light",
+        "accept": [
+         "light",
+         "a light",
+         "lamp"
+        ],
+        "emoji": "💡"
+       },
+       {
+        "id": "fr-gen-l1-3",
+        "text": "le livre",
+        "en": "The book",
+        "accept": [
+         "book"
+        ],
+        "emoji": "📖"
+       },
+       {
+        "id": "fr-home-l2-6",
+        "text": "la clé",
+        "en": "Key",
+        "accept": [
+         "key",
+         "a key"
+        ],
+        "emoji": "🔑"
+       }
+      ]
+     },
+     {
+      "id": "fr-home-l3",
+      "title": "Bathroom & kitchen",
+      "words": [
+       {
+        "id": "fr-home-l3-0",
+        "text": "la baignoire",
+        "en": "Bath",
+        "accept": [
+         "bath",
+         "a bath",
+         "bathtub"
+        ],
+        "emoji": "🛁"
+       },
+       {
+        "id": "fr-home-l3-1",
+        "text": "les toilettes",
+        "en": "Toilet",
+        "accept": [
+         "toilet",
+         "the toilet",
+         "loo",
+         "bathroom"
+        ],
+        "emoji": "🚽"
+       },
+       {
+        "id": "fr-home-l3-2",
+        "text": "le savon",
+        "en": "Soap",
+        "emoji": "🧼"
+       },
+       {
+        "id": "fr-home-l3-3",
+        "text": "la brosse à dents",
+        "en": "Toothbrush",
+        "accept": [
+         "toothbrush",
+         "a toothbrush"
+        ],
+        "emoji": "🪥"
+       },
+       {
+        "id": "fr-home-l3-4",
+        "text": "l'assiette",
+        "en": "Plate",
+        "accept": [
+         "plate",
+         "a plate"
+        ],
+        "emoji": "🍽️"
+       },
+       {
+        "id": "fr-home-l3-5",
+        "text": "la cuillère",
+        "en": "Spoon",
+        "accept": [
+         "spoon",
+         "a spoon"
+        ],
+        "emoji": "🥄"
        }
       ]
      }
@@ -1293,6 +2276,148 @@
          "the flight"
         ],
         "emoji": "🛬"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fr-outside",
+    "title": "Outside",
+    "tagline": "Look up, look round, watch it go.",
+    "extra": true,
+    "lessons": [
+     {
+      "id": "fr-outside-l1",
+      "title": "Nature",
+      "words": [
+       {
+        "id": "fr-outside-l1-0",
+        "text": "le soleil",
+        "en": "Sun",
+        "accept": [
+         "sun",
+         "the sun"
+        ],
+        "emoji": "🌞"
+       },
+       {
+        "id": "fr-lit-l1-1",
+        "text": "la lune",
+        "en": "Moon",
+        "accept": [
+         "the moon"
+        ],
+        "emoji": "🌙",
+        "note": "As in the old song Au clair de la lune."
+       },
+       {
+        "id": "fr-outside-l1-2",
+        "text": "l'arbre",
+        "en": "Tree",
+        "accept": [
+         "tree",
+         "a tree"
+        ],
+        "emoji": "🌳"
+       },
+       {
+        "id": "fr-outside-l1-3",
+        "text": "la fleur",
+        "en": "Flower",
+        "accept": [
+         "flower",
+         "a flower"
+        ],
+        "emoji": "🌼"
+       },
+       {
+        "id": "fr-outside-l1-4",
+        "text": "l'arc-en-ciel",
+        "en": "Rainbow",
+        "accept": [
+         "rainbow",
+         "a rainbow"
+        ],
+        "emoji": "🌈"
+       },
+       {
+        "id": "fr-outside-l1-5",
+        "text": "la montagne",
+        "en": "Mountain",
+        "accept": [
+         "mountain",
+         "a mountain"
+        ],
+        "emoji": "⛰️"
+       }
+      ]
+     },
+     {
+      "id": "fr-outside-l2",
+      "title": "Things that go",
+      "words": [
+       {
+        "id": "fr-outside-l2-0",
+        "text": "la moto",
+        "en": "Motorbike",
+        "accept": [
+         "motorbike",
+         "a motorbike",
+         "motorcycle"
+        ],
+        "emoji": "🏍️"
+       },
+       {
+        "id": "fr-outside-l2-1",
+        "text": "le camion de pompiers",
+        "en": "Fire engine",
+        "accept": [
+         "fire engine",
+         "a fire engine",
+         "fire truck"
+        ],
+        "emoji": "🚒"
+       },
+       {
+        "id": "fr-outside-l2-2",
+        "text": "l'ambulance",
+        "en": "Ambulance",
+        "accept": [
+         "ambulance",
+         "an ambulance"
+        ],
+        "emoji": "🚑"
+       },
+       {
+        "id": "fr-outside-l2-3",
+        "text": "le tracteur",
+        "en": "Tractor",
+        "accept": [
+         "tractor",
+         "a tractor"
+        ],
+        "emoji": "🚜"
+       },
+       {
+        "id": "fr-outside-l2-4",
+        "text": "l'hélicoptère",
+        "en": "Helicopter",
+        "accept": [
+         "helicopter",
+         "a helicopter"
+        ],
+        "emoji": "🚁"
+       },
+       {
+        "id": "fr-outside-l2-5",
+        "text": "la fusée",
+        "en": "Rocket",
+        "accept": [
+         "rocket",
+         "a rocket"
+        ],
+        "emoji": "🚀"
        }
       ]
      }
@@ -1707,6 +2832,215 @@
          "i have a fever"
         ],
         "emoji": "🌡️"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fr-actions",
+    "title": "Doing Words",
+    "tagline": "Run, jump, laugh, hug.",
+    "extra": true,
+    "lessons": [
+     {
+      "id": "fr-actions-l1",
+      "title": "On the move",
+      "words": [
+       {
+        "id": "fr-actions-l1-0",
+        "text": "courir",
+        "en": "Run",
+        "accept": [
+         "run",
+         "to run"
+        ],
+        "emoji": "🏃"
+       },
+       {
+        "id": "fr-actions-l1-1",
+        "text": "marcher",
+        "en": "Walk",
+        "accept": [
+         "walk",
+         "to walk"
+        ],
+        "emoji": "🚶"
+       },
+       {
+        "id": "fr-actions-l1-2",
+        "text": "sauter",
+        "en": "Jump",
+        "accept": [
+         "jump",
+         "to jump"
+        ]
+       },
+       {
+        "id": "fr-actions-l1-3",
+        "text": "nager",
+        "en": "Swim",
+        "accept": [
+         "swim",
+         "to swim"
+        ],
+        "emoji": "🏊"
+       },
+       {
+        "id": "fr-actions-l1-4",
+        "text": "danser",
+        "en": "Dance",
+        "accept": [
+         "dance",
+         "to dance"
+        ],
+        "emoji": "💃"
+       },
+       {
+        "id": "fr-actions-l1-5",
+        "text": "grimper",
+        "en": "Climb",
+        "accept": [
+         "climb",
+         "to climb"
+        ],
+        "emoji": "🧗"
+       }
+      ]
+     },
+     {
+      "id": "fr-actions-l2",
+      "title": "Every day",
+      "words": [
+       {
+        "id": "fr-actions-l2-0",
+        "text": "manger",
+        "en": "Eat",
+        "accept": [
+         "eat",
+         "to eat"
+        ],
+        "emoji": "🍴"
+       },
+       {
+        "id": "fr-actions-l2-1",
+        "text": "boire",
+        "en": "Drink",
+        "accept": [
+         "drink",
+         "to drink"
+        ],
+        "emoji": "🥤"
+       },
+       {
+        "id": "fr-actions-l2-2",
+        "text": "dormir",
+        "en": "Sleep",
+        "accept": [
+         "sleep",
+         "to sleep"
+        ],
+        "emoji": "😴"
+       },
+       {
+        "id": "fr-actions-l2-3",
+        "text": "jouer",
+        "en": "Play",
+        "accept": [
+         "play",
+         "to play"
+        ],
+        "emoji": "🛝"
+       },
+       {
+        "id": "fr-actions-l2-4",
+        "text": "s'asseoir",
+        "en": "Sit",
+        "accept": [
+         "sit",
+         "to sit",
+         "sit down",
+         "to sit down"
+        ]
+       },
+       {
+        "id": "fr-actions-l2-5",
+        "text": "regarder",
+        "en": "Look",
+        "accept": [
+         "look",
+         "to look",
+         "watch",
+         "to watch"
+        ],
+        "emoji": "👀"
+       }
+      ]
+     },
+     {
+      "id": "fr-actions-l3",
+      "title": "Songs, pictures & cuddles",
+      "words": [
+       {
+        "id": "fr-actions-l3-0",
+        "text": "chanter",
+        "en": "Sing",
+        "accept": [
+         "sing",
+         "to sing"
+        ],
+        "emoji": "🎤"
+       },
+       {
+        "id": "fr-actions-l3-1",
+        "text": "dessiner",
+        "en": "Draw",
+        "accept": [
+         "draw",
+         "to draw"
+        ],
+        "emoji": "🖍️"
+       },
+       {
+        "id": "fr-actions-l3-2",
+        "text": "lire",
+        "en": "Read",
+        "accept": [
+         "read",
+         "to read"
+        ],
+        "emoji": "📚"
+       },
+       {
+        "id": "fr-actions-l3-3",
+        "text": "rire",
+        "en": "Laugh",
+        "accept": [
+         "laugh",
+         "to laugh"
+        ],
+        "emoji": "😂"
+       },
+       {
+        "id": "fr-actions-l3-4",
+        "text": "pleurer",
+        "en": "Cry",
+        "accept": [
+         "cry",
+         "to cry"
+        ],
+        "emoji": "😭"
+       },
+       {
+        "id": "fr-actions-l3-5",
+        "text": "faire un câlin",
+        "en": "Hug",
+        "accept": [
+         "hug",
+         "to hug",
+         "cuddle"
+        ],
+        "emoji": "🤗"
        }
       ]
      }

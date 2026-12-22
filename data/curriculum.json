@@ -200,6 +200,351 @@
         ]
       },
       {
+        "id": "animals",
+        "title": "Animals",
+        "tagline": "Pets, farm friends and a few wild ones.",
+        "extra": true,
+        "lessons": [
+          {
+            "id": "animals-l1",
+            "title": "Pets",
+            "words": [
+              {
+                "id": "animals-l1-0",
+                "thai": "หมา",
+                "roman": "mǎa",
+                "en": "Dog",
+                "tone": "rising",
+                "accept": [
+                  "dog",
+                  "a dog"
+                ],
+                "emoji": "🐶"
+              },
+              {
+                "id": "animals-l1-1",
+                "thai": "แมว",
+                "roman": "mɛɛo",
+                "en": "Cat",
+                "tone": "mid",
+                "accept": [
+                  "cat",
+                  "a cat"
+                ],
+                "emoji": "🐱"
+              },
+              {
+                "id": "animals-l1-2",
+                "thai": "กระต่าย",
+                "roman": "krà-tàai",
+                "en": "Rabbit",
+                "tone": "low",
+                "tones": [
+                  "low",
+                  "low"
+                ],
+                "accept": [
+                  "rabbit",
+                  "a rabbit",
+                  "bunny"
+                ],
+                "emoji": "🐰"
+              },
+              {
+                "id": "animals-l1-3",
+                "thai": "หนู",
+                "roman": "nǔu",
+                "en": "Mouse",
+                "tone": "rising",
+                "accept": [
+                  "mouse",
+                  "a mouse"
+                ],
+                "emoji": "🐭"
+              },
+              {
+                "id": "animals-l1-4",
+                "thai": "นก",
+                "roman": "nók",
+                "en": "Bird",
+                "tone": "high",
+                "accept": [
+                  "bird",
+                  "a bird"
+                ],
+                "emoji": "🐦"
+              },
+              {
+                "id": "animals-l1-5",
+                "thai": "เต่า",
+                "roman": "tào",
+                "en": "Tortoise",
+                "tone": "low",
+                "accept": [
+                  "tortoise",
+                  "a tortoise",
+                  "turtle"
+                ],
+                "emoji": "🐢"
+              }
+            ]
+          },
+          {
+            "id": "animals-l2",
+            "title": "On the farm",
+            "words": [
+              {
+                "id": "animals-l2-0",
+                "thai": "วัว",
+                "roman": "wua",
+                "en": "Cow",
+                "tone": "mid",
+                "accept": [
+                  "cow",
+                  "a cow"
+                ],
+                "emoji": "🐮"
+              },
+              {
+                "id": "animals-l2-1",
+                "thai": "หมู",
+                "roman": "mǔu",
+                "en": "Pig",
+                "tone": "rising",
+                "accept": [
+                  "pig",
+                  "a pig"
+                ],
+                "emoji": "🐷",
+                "note": "หมู is the animal and the meat: pig and pork are the same word."
+              },
+              {
+                "id": "animals-l2-2",
+                "thai": "ม้า",
+                "roman": "máa",
+                "en": "Horse",
+                "tone": "high",
+                "accept": [
+                  "horse",
+                  "a horse"
+                ],
+                "emoji": "🐴"
+              },
+              {
+                "id": "animals-l2-3",
+                "thai": "แกะ",
+                "roman": "kɛ̀",
+                "en": "Sheep",
+                "tone": "low",
+                "accept": [
+                  "sheep",
+                  "a sheep"
+                ],
+                "emoji": "🐑"
+              },
+              {
+                "id": "animals-l2-4",
+                "thai": "เป็ด",
+                "roman": "pèt",
+                "en": "Duck",
+                "tone": "low",
+                "accept": [
+                  "duck",
+                  "a duck"
+                ],
+                "emoji": "🦆"
+              },
+              {
+                "id": "animals-l2-5",
+                "thai": "ไก่",
+                "roman": "kài",
+                "en": "Hen",
+                "tone": "low",
+                "accept": [
+                  "hen",
+                  "a hen",
+                  "chicken"
+                ],
+                "emoji": "🐔",
+                "note": "ไก่ is any chicken, alive or on your plate."
+              }
+            ]
+          },
+          {
+            "id": "animals-l3",
+            "title": "Wild animals",
+            "words": [
+              {
+                "id": "animals-l3-0",
+                "thai": "ช้าง",
+                "roman": "cháang",
+                "en": "Elephant",
+                "tone": "high",
+                "accept": [
+                  "elephant",
+                  "an elephant"
+                ],
+                "emoji": "🐘"
+              },
+              {
+                "id": "animals-l3-1",
+                "thai": "สิงโต",
+                "roman": "sǐng-too",
+                "en": "Lion",
+                "tone": "",
+                "tones": [
+                  "rising",
+                  "mid"
+                ],
+                "accept": [
+                  "lion",
+                  "a lion"
+                ],
+                "emoji": "🦁"
+              },
+              {
+                "id": "animals-l3-2",
+                "thai": "เสือ",
+                "roman": "sǔea",
+                "en": "Tiger",
+                "tone": "rising",
+                "accept": [
+                  "tiger",
+                  "a tiger"
+                ],
+                "emoji": "🐯"
+              },
+              {
+                "id": "animals-l3-3",
+                "thai": "ลิง",
+                "roman": "ling",
+                "en": "Monkey",
+                "tone": "mid",
+                "accept": [
+                  "monkey",
+                  "a monkey"
+                ],
+                "emoji": "🐵"
+              },
+              {
+                "id": "animals-l3-4",
+                "thai": "หมี",
+                "roman": "mǐi",
+                "en": "Bear",
+                "tone": "rising",
+                "accept": [
+                  "bear",
+                  "a bear"
+                ],
+                "emoji": "🐻"
+              },
+              {
+                "id": "animals-l3-5",
+                "thai": "งู",
+                "roman": "nguu",
+                "en": "Snake",
+                "tone": "mid",
+                "accept": [
+                  "snake",
+                  "a snake"
+                ],
+                "emoji": "🐍"
+              }
+            ]
+          },
+          {
+            "id": "animals-l4",
+            "title": "Little creatures",
+            "words": [
+              {
+                "id": "animals-l4-0",
+                "thai": "ผีเสื้อ",
+                "roman": "phǐi-sûea",
+                "en": "Butterfly",
+                "tone": "",
+                "tones": [
+                  "rising",
+                  "falling"
+                ],
+                "accept": [
+                  "butterfly",
+                  "a butterfly"
+                ],
+                "emoji": "🦋"
+              },
+              {
+                "id": "animals-l4-1",
+                "thai": "ผึ้ง",
+                "roman": "phûeng",
+                "en": "Bee",
+                "tone": "falling",
+                "accept": [
+                  "bee",
+                  "a bee"
+                ],
+                "emoji": "🐝"
+              },
+              {
+                "id": "animals-l4-2",
+                "thai": "มด",
+                "roman": "mót",
+                "en": "Ant",
+                "tone": "high",
+                "accept": [
+                  "ant",
+                  "an ant"
+                ],
+                "emoji": "🐜"
+              },
+              {
+                "id": "animals-l4-3",
+                "thai": "แมงมุม",
+                "roman": "mɛɛng-mum",
+                "en": "Spider",
+                "tone": "mid",
+                "tones": [
+                  "mid",
+                  "mid"
+                ],
+                "accept": [
+                  "spider",
+                  "a spider"
+                ],
+                "emoji": "🕷️"
+              },
+              {
+                "id": "animals-l4-4",
+                "thai": "กบ",
+                "roman": "kòp",
+                "en": "Frog",
+                "tone": "low",
+                "accept": [
+                  "frog",
+                  "a frog"
+                ],
+                "emoji": "🐸"
+              },
+              {
+                "id": "animals-l4-5",
+                "thai": "หอยทาก",
+                "roman": "hɔ̌ɔi-thâak",
+                "en": "Snail",
+                "tone": "",
+                "tones": [
+                  "rising",
+                  "falling"
+                ],
+                "accept": [
+                  "snail",
+                  "a snail"
+                ],
+                "emoji": "🐌"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "numbers1",
         "title": "Numbers 1–10",
         "tagline": "Count on your fingers together.",
@@ -618,7 +963,7 @@
                 "id": "fam-l2-2",
                 "thai": "ตา",
                 "roman": "taa",
-                "en": "Grandfather (mom's side)",
+                "en": "Grandfather (mum's side)",
                 "tone": "mid",
                 "emoji": "👴🏽"
               },
@@ -626,7 +971,7 @@
                 "id": "fam-l2-3",
                 "thai": "ยาย",
                 "roman": "yaai",
-                "en": "Grandmother (mom's side)",
+                "en": "Grandmother (mum's side)",
                 "tone": "mid",
                 "emoji": "👵🏽"
               },
@@ -649,6 +994,189 @@
                 "en": "Child / kid",
                 "tone": "falling",
                 "emoji": "🧒"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "body",
+        "title": "My Body",
+        "tagline": "From your nose to your toes.",
+        "extra": true,
+        "lessons": [
+          {
+            "id": "body-l1",
+            "title": "My face",
+            "words": [
+              {
+                "id": "body-l1-0",
+                "thai": "ตา",
+                "roman": "taa",
+                "en": "Eye",
+                "tone": "mid",
+                "accept": [
+                  "eye",
+                  "an eye",
+                  "eyes"
+                ],
+                "emoji": "👁️",
+                "note": "ตา is also what you call your grandad on Mum's side."
+              },
+              {
+                "id": "body-l1-1",
+                "thai": "หู",
+                "roman": "hǔu",
+                "en": "Ear",
+                "tone": "rising",
+                "accept": [
+                  "ear",
+                  "an ear",
+                  "ears"
+                ],
+                "emoji": "👂"
+              },
+              {
+                "id": "body-l1-2",
+                "thai": "จมูก",
+                "roman": "jà-mùuk",
+                "en": "Nose",
+                "tone": "low",
+                "tones": [
+                  "low",
+                  "low"
+                ],
+                "accept": [
+                  "nose",
+                  "a nose"
+                ],
+                "emoji": "👃"
+              },
+              {
+                "id": "body-l1-3",
+                "thai": "ปาก",
+                "roman": "pàak",
+                "en": "Mouth",
+                "tone": "low",
+                "accept": [
+                  "mouth",
+                  "a mouth"
+                ],
+                "emoji": "👄"
+              },
+              {
+                "id": "body-l1-4",
+                "thai": "ฟัน",
+                "roman": "fan",
+                "en": "Tooth",
+                "tone": "mid",
+                "accept": [
+                  "tooth",
+                  "a tooth",
+                  "teeth"
+                ],
+                "emoji": "🦷"
+              },
+              {
+                "id": "body-l1-5",
+                "thai": "ผม",
+                "roman": "phǒm",
+                "en": "Hair",
+                "tone": "rising",
+                "emoji": "💇",
+                "note": "Men and boys also say ผม for “I”."
+              }
+            ]
+          },
+          {
+            "id": "body-l2",
+            "title": "Head to toe",
+            "words": [
+              {
+                "id": "body-l2-0",
+                "thai": "หัว",
+                "roman": "hǔa",
+                "en": "Head",
+                "tone": "rising",
+                "accept": [
+                  "head",
+                  "a head"
+                ],
+                "emoji": "🙂"
+              },
+              {
+                "id": "body-l2-1",
+                "thai": "มือ",
+                "roman": "mue",
+                "en": "Hand",
+                "tone": "mid",
+                "accept": [
+                  "hand",
+                  "a hand",
+                  "hands"
+                ],
+                "emoji": "✋"
+              },
+              {
+                "id": "body-l2-2",
+                "thai": "นิ้ว",
+                "roman": "níu",
+                "en": "Finger",
+                "tone": "high",
+                "accept": [
+                  "finger",
+                  "a finger"
+                ],
+                "emoji": "☝️"
+              },
+              {
+                "id": "body-l2-3",
+                "thai": "แขน",
+                "roman": "khɛ̌ɛn",
+                "en": "Arm",
+                "tone": "rising",
+                "accept": [
+                  "arm",
+                  "an arm"
+                ],
+                "emoji": "💪"
+              },
+              {
+                "id": "body-l2-4",
+                "thai": "ท้อง",
+                "roman": "thɔ́ɔng",
+                "en": "Tummy",
+                "tone": "high",
+                "accept": [
+                  "tummy",
+                  "stomach",
+                  "belly"
+                ]
+              },
+              {
+                "id": "body-l2-5",
+                "thai": "ขา",
+                "roman": "khǎa",
+                "en": "Leg",
+                "tone": "rising",
+                "accept": [
+                  "leg",
+                  "a leg"
+                ],
+                "emoji": "🦵"
+              },
+              {
+                "id": "body-l2-6",
+                "thai": "เท้า",
+                "roman": "tháao",
+                "en": "Foot",
+                "tone": "high",
+                "accept": [
+                  "foot",
+                  "a foot",
+                  "feet"
+                ],
+                "emoji": "🦶"
               }
             ]
           }
@@ -939,6 +1467,299 @@
         ]
       },
       {
+        "id": "yummy",
+        "title": "Fruit, Dinner & Treats",
+        "tagline": "More things worth asking for.",
+        "extra": true,
+        "lessons": [
+          {
+            "id": "yummy-l1",
+            "title": "Fruit",
+            "words": [
+              {
+                "id": "yummy-l1-0",
+                "thai": "กล้วย",
+                "roman": "klûai",
+                "en": "Banana",
+                "tone": "falling",
+                "accept": [
+                  "banana",
+                  "a banana"
+                ],
+                "emoji": "🍌"
+              },
+              {
+                "id": "yummy-l1-1",
+                "thai": "ส้ม",
+                "roman": "sôm",
+                "en": "Orange",
+                "tone": "falling",
+                "accept": [
+                  "orange",
+                  "an orange"
+                ],
+                "emoji": "🍊"
+              },
+              {
+                "id": "yummy-l1-2",
+                "thai": "มะม่วง",
+                "roman": "má-mûang",
+                "en": "Mango",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "falling"
+                ],
+                "accept": [
+                  "mango",
+                  "a mango"
+                ],
+                "emoji": "🥭"
+              },
+              {
+                "id": "yummy-l1-3",
+                "thai": "แตงโม",
+                "roman": "tɛɛng-moo",
+                "en": "Watermelon",
+                "tone": "mid",
+                "tones": [
+                  "mid",
+                  "mid"
+                ],
+                "accept": [
+                  "watermelon",
+                  "a watermelon"
+                ],
+                "emoji": "🍉"
+              },
+              {
+                "id": "yummy-l1-4",
+                "thai": "สับปะรด",
+                "roman": "sàp-pà-rót",
+                "en": "Pineapple",
+                "tone": "",
+                "tones": [
+                  "low",
+                  "low",
+                  "high"
+                ],
+                "accept": [
+                  "pineapple",
+                  "a pineapple"
+                ],
+                "emoji": "🍍"
+              },
+              {
+                "id": "yummy-l1-5",
+                "thai": "แอปเปิ้ล",
+                "roman": "ɛ́p-pə̂n",
+                "en": "Apple",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "falling"
+                ],
+                "accept": [
+                  "apple",
+                  "an apple"
+                ],
+                "emoji": "🍏"
+              }
+            ]
+          },
+          {
+            "id": "yummy-l2",
+            "title": "Dinner time",
+            "words": [
+              {
+                "id": "yummy-l2-0",
+                "thai": "ไข่",
+                "roman": "khài",
+                "en": "Egg",
+                "tone": "low",
+                "accept": [
+                  "egg",
+                  "an egg"
+                ],
+                "emoji": "🥚"
+              },
+              {
+                "id": "yummy-l2-1",
+                "thai": "ขนมปัง",
+                "roman": "khà-nǒm-pang",
+                "en": "Bread",
+                "tone": "",
+                "tones": [
+                  "low",
+                  "rising",
+                  "mid"
+                ],
+                "emoji": "🍞"
+              },
+              {
+                "id": "yummy-l2-2",
+                "thai": "ก๋วยเตี๋ยว",
+                "roman": "kǔai-tǐao",
+                "en": "Noodles",
+                "tone": "rising",
+                "tones": [
+                  "rising",
+                  "rising"
+                ],
+                "accept": [
+                  "noodles",
+                  "noodle soup"
+                ],
+                "emoji": "🍜"
+              },
+              {
+                "id": "yummy-l2-3",
+                "thai": "แครอท",
+                "roman": "khɛɛ-rɔ̀t",
+                "en": "Carrot",
+                "tone": "",
+                "tones": [
+                  "mid",
+                  "low"
+                ],
+                "accept": [
+                  "carrot",
+                  "a carrot"
+                ],
+                "emoji": "🥕"
+              },
+              {
+                "id": "yummy-l2-4",
+                "thai": "มะเขือเทศ",
+                "roman": "má-khǔea-thêet",
+                "en": "Tomato",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "rising",
+                  "falling"
+                ],
+                "accept": [
+                  "tomato",
+                  "a tomato"
+                ],
+                "emoji": "🍅"
+              },
+              {
+                "id": "yummy-l2-5",
+                "thai": "ข้าวโพด",
+                "roman": "khâao-phôot",
+                "en": "Sweetcorn",
+                "tone": "falling",
+                "tones": [
+                  "falling",
+                  "falling"
+                ],
+                "accept": [
+                  "sweetcorn",
+                  "corn"
+                ],
+                "emoji": "🌽"
+              }
+            ]
+          },
+          {
+            "id": "yummy-l3",
+            "title": "Treats",
+            "words": [
+              {
+                "id": "yummy-l3-0",
+                "thai": "เค้ก",
+                "roman": "khéek",
+                "en": "Cake",
+                "tone": "high",
+                "accept": [
+                  "cake",
+                  "a cake"
+                ],
+                "emoji": "🍰"
+              },
+              {
+                "id": "yummy-l3-1",
+                "thai": "คุกกี้",
+                "roman": "khúk-kîi",
+                "en": "Biscuit",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "falling"
+                ],
+                "accept": [
+                  "biscuit",
+                  "a biscuit",
+                  "cookie"
+                ],
+                "emoji": "🍪"
+              },
+              {
+                "id": "yummy-l3-2",
+                "thai": "อมยิ้ม",
+                "roman": "om-yím",
+                "en": "Lollipop",
+                "tone": "",
+                "tones": [
+                  "mid",
+                  "high"
+                ],
+                "accept": [
+                  "lollipop",
+                  "a lollipop",
+                  "lolly"
+                ],
+                "emoji": "🍭",
+                "note": "Word for word: “hold in your mouth and smile”."
+              },
+              {
+                "id": "yummy-l3-3",
+                "thai": "ช็อกโกแลต",
+                "roman": "chɔ́k-koo-lɛ́t",
+                "en": "Chocolate",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "mid",
+                  "high"
+                ],
+                "emoji": "🍫"
+              },
+              {
+                "id": "yummy-l3-4",
+                "thai": "น้ำส้ม",
+                "roman": "náam-sôm",
+                "en": "Orange juice",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "falling"
+                ],
+                "accept": [
+                  "orange juice",
+                  "juice"
+                ],
+                "emoji": "🧃"
+              },
+              {
+                "id": "yummy-l3-5",
+                "thai": "ป๊อปคอร์น",
+                "roman": "pɔ́p-khɔɔn",
+                "en": "Popcorn",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "mid"
+                ],
+                "emoji": "🍿"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "phrases",
         "title": "Everyday Phrases",
         "tagline": "Small words that unlock real conversations.",
@@ -1098,6 +1919,219 @@
                   "mid"
                 ],
                 "emoji": "🛠️"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "clothes",
+        "title": "Clothes",
+        "tagline": "What to wear today.",
+        "extra": true,
+        "lessons": [
+          {
+            "id": "clothes-l1",
+            "title": "Getting dressed",
+            "words": [
+              {
+                "id": "clothes-l1-0",
+                "thai": "เสื้อ",
+                "roman": "sûea",
+                "en": "T-shirt",
+                "tone": "falling",
+                "accept": [
+                  "t-shirt",
+                  "a t-shirt",
+                  "tee shirt",
+                  "shirt",
+                  "top"
+                ],
+                "emoji": "👕"
+              },
+              {
+                "id": "clothes-l1-1",
+                "thai": "กางเกง",
+                "roman": "kaang-keeng",
+                "en": "Trousers",
+                "tone": "mid",
+                "tones": [
+                  "mid",
+                  "mid"
+                ],
+                "accept": [
+                  "trousers",
+                  "pants"
+                ],
+                "emoji": "👖"
+              },
+              {
+                "id": "clothes-l1-2",
+                "thai": "ชุดกระโปรง",
+                "roman": "chút-krà-proong",
+                "en": "Dress",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "low",
+                  "mid"
+                ],
+                "accept": [
+                  "dress",
+                  "a dress"
+                ],
+                "emoji": "👗"
+              },
+              {
+                "id": "clothes-l1-3",
+                "thai": "ถุงเท้า",
+                "roman": "thǔng-tháao",
+                "en": "Socks",
+                "tone": "",
+                "tones": [
+                  "rising",
+                  "high"
+                ],
+                "accept": [
+                  "socks",
+                  "sock"
+                ],
+                "emoji": "🧦"
+              },
+              {
+                "id": "clothes-l1-4",
+                "thai": "รองเท้า",
+                "roman": "rɔɔng-tháao",
+                "en": "Shoes",
+                "tone": "",
+                "tones": [
+                  "mid",
+                  "high"
+                ],
+                "accept": [
+                  "shoes",
+                  "shoe"
+                ],
+                "emoji": "👟"
+              },
+              {
+                "id": "clothes-l1-5",
+                "thai": "หมวก",
+                "roman": "mùak",
+                "en": "Cap",
+                "tone": "low",
+                "accept": [
+                  "cap",
+                  "a cap",
+                  "hat",
+                  "a hat"
+                ],
+                "emoji": "🧢"
+              }
+            ]
+          },
+          {
+            "id": "clothes-l2",
+            "title": "A cold day",
+            "words": [
+              {
+                "id": "clothes-l2-0",
+                "thai": "เสื้อกันหนาว",
+                "roman": "sûea-kan-nǎao",
+                "en": "Coat",
+                "tone": "",
+                "tones": [
+                  "falling",
+                  "mid",
+                  "rising"
+                ],
+                "accept": [
+                  "coat",
+                  "a coat",
+                  "jacket"
+                ],
+                "emoji": "🧥"
+              },
+              {
+                "id": "clothes-l2-1",
+                "thai": "ผ้าพันคอ",
+                "roman": "phâa-phan-khɔɔ",
+                "en": "Scarf",
+                "tone": "",
+                "tones": [
+                  "falling",
+                  "mid",
+                  "mid"
+                ],
+                "accept": [
+                  "scarf",
+                  "a scarf"
+                ],
+                "emoji": "🧣"
+              },
+              {
+                "id": "clothes-l2-2",
+                "thai": "ถุงมือ",
+                "roman": "thǔng-mue",
+                "en": "Gloves",
+                "tone": "",
+                "tones": [
+                  "rising",
+                  "mid"
+                ],
+                "accept": [
+                  "gloves",
+                  "glove"
+                ],
+                "emoji": "🧤"
+              },
+              {
+                "id": "clothes-l2-3",
+                "thai": "รองเท้าบูต",
+                "roman": "rɔɔng-tháao-bùut",
+                "en": "Boots",
+                "tone": "",
+                "tones": [
+                  "mid",
+                  "high",
+                  "low"
+                ],
+                "accept": [
+                  "boots",
+                  "boot"
+                ],
+                "emoji": "👢"
+              },
+              {
+                "id": "clothes-l2-4",
+                "thai": "แว่นตา",
+                "roman": "wɛ̂n-taa",
+                "en": "Glasses",
+                "tone": "",
+                "tones": [
+                  "falling",
+                  "mid"
+                ],
+                "emoji": "👓"
+              },
+              {
+                "id": "clothes-l2-5",
+                "thai": "กระเป๋าเป้",
+                "roman": "krà-pǎo-pêe",
+                "en": "Backpack",
+                "tone": "",
+                "tones": [
+                  "low",
+                  "rising",
+                  "falling"
+                ],
+                "accept": [
+                  "backpack",
+                  "a backpack",
+                  "rucksack",
+                  "school bag"
+                ],
+                "emoji": "🎒"
               }
             ]
           }
@@ -1390,6 +2424,329 @@
         ]
       },
       {
+        "id": "home",
+        "title": "Toys & Home",
+        "tagline": "Everything within reach at home.",
+        "extra": true,
+        "lessons": [
+          {
+            "id": "home-l1",
+            "title": "Toys",
+            "words": [
+              {
+                "id": "home-l1-0",
+                "thai": "ลูกบอล",
+                "roman": "lûuk-bɔɔn",
+                "en": "Ball",
+                "tone": "",
+                "tones": [
+                  "falling",
+                  "mid"
+                ],
+                "accept": [
+                  "ball",
+                  "a ball"
+                ],
+                "emoji": "⚽"
+              },
+              {
+                "id": "home-l1-1",
+                "thai": "ตุ๊กตาหมี",
+                "roman": "túk-kà-taa-mǐi",
+                "en": "Teddy bear",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "low",
+                  "mid",
+                  "rising"
+                ],
+                "accept": [
+                  "teddy bear",
+                  "teddy",
+                  "a teddy"
+                ],
+                "emoji": "🧸"
+              },
+              {
+                "id": "home-l1-2",
+                "thai": "ตุ๊กตา",
+                "roman": "túk-kà-taa",
+                "en": "Doll",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "low",
+                  "mid"
+                ],
+                "accept": [
+                  "doll",
+                  "a doll"
+                ],
+                "emoji": "🪆",
+                "note": "Add หมี (bear) and you have a teddy bear: ตุ๊กตาหมี."
+              },
+              {
+                "id": "home-l1-3",
+                "thai": "ลูกโป่ง",
+                "roman": "lûuk-pòong",
+                "en": "Balloon",
+                "tone": "",
+                "tones": [
+                  "falling",
+                  "low"
+                ],
+                "accept": [
+                  "balloon",
+                  "a balloon"
+                ],
+                "emoji": "🎈"
+              },
+              {
+                "id": "home-l1-4",
+                "thai": "จิ๊กซอว์",
+                "roman": "jík-sɔɔ",
+                "en": "Jigsaw",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "mid"
+                ],
+                "accept": [
+                  "jigsaw",
+                  "a jigsaw",
+                  "puzzle",
+                  "jigsaw puzzle"
+                ],
+                "emoji": "🧩"
+              },
+              {
+                "id": "home-l1-5",
+                "thai": "หุ่นยนต์",
+                "roman": "hùn-yon",
+                "en": "Robot",
+                "tone": "",
+                "tones": [
+                  "low",
+                  "mid"
+                ],
+                "accept": [
+                  "robot",
+                  "a robot"
+                ],
+                "emoji": "🤖"
+              }
+            ]
+          },
+          {
+            "id": "home-l2",
+            "title": "My room",
+            "words": [
+              {
+                "id": "home-l2-0",
+                "thai": "เตียง",
+                "roman": "tiang",
+                "en": "Bed",
+                "tone": "mid",
+                "accept": [
+                  "bed",
+                  "a bed"
+                ],
+                "emoji": "🛏️"
+              },
+              {
+                "id": "home-l2-1",
+                "thai": "ประตู",
+                "roman": "prà-tuu",
+                "en": "Door",
+                "tone": "",
+                "tones": [
+                  "low",
+                  "mid"
+                ],
+                "accept": [
+                  "door",
+                  "a door"
+                ],
+                "emoji": "🚪"
+              },
+              {
+                "id": "home-l2-2",
+                "thai": "หน้าต่าง",
+                "roman": "nâa-tàang",
+                "en": "Window",
+                "tone": "",
+                "tones": [
+                  "falling",
+                  "low"
+                ],
+                "accept": [
+                  "window",
+                  "a window"
+                ],
+                "emoji": "🪟"
+              },
+              {
+                "id": "home-l2-3",
+                "thai": "เก้าอี้",
+                "roman": "kâo-îi",
+                "en": "Chair",
+                "tone": "falling",
+                "tones": [
+                  "falling",
+                  "falling"
+                ],
+                "accept": [
+                  "chair",
+                  "a chair"
+                ],
+                "emoji": "🪑"
+              },
+              {
+                "id": "home-l2-4",
+                "thai": "ไฟ",
+                "roman": "fai",
+                "en": "Light",
+                "tone": "mid",
+                "accept": [
+                  "light",
+                  "a light",
+                  "lamp"
+                ],
+                "emoji": "💡"
+              },
+              {
+                "id": "home-l2-5",
+                "thai": "หนังสือ",
+                "roman": "nǎng-sǔe",
+                "en": "Book",
+                "tone": "rising",
+                "tones": [
+                  "rising",
+                  "rising"
+                ],
+                "accept": [
+                  "book",
+                  "a book"
+                ],
+                "emoji": "📖"
+              },
+              {
+                "id": "home-l2-6",
+                "thai": "กุญแจ",
+                "roman": "kun-jɛɛ",
+                "en": "Key",
+                "tone": "mid",
+                "tones": [
+                  "mid",
+                  "mid"
+                ],
+                "accept": [
+                  "key",
+                  "a key"
+                ],
+                "emoji": "🔑"
+              }
+            ]
+          },
+          {
+            "id": "home-l3",
+            "title": "Bathroom & kitchen",
+            "words": [
+              {
+                "id": "home-l3-0",
+                "thai": "อ่างอาบน้ำ",
+                "roman": "àang-àap-náam",
+                "en": "Bath",
+                "tone": "",
+                "tones": [
+                  "low",
+                  "low",
+                  "high"
+                ],
+                "accept": [
+                  "bath",
+                  "a bath",
+                  "bathtub"
+                ],
+                "emoji": "🛁"
+              },
+              {
+                "id": "home-l3-1",
+                "thai": "ห้องน้ำ",
+                "roman": "hɔ̂ng-náam",
+                "en": "Toilet",
+                "tone": "",
+                "tones": [
+                  "falling",
+                  "high"
+                ],
+                "accept": [
+                  "toilet",
+                  "the toilet",
+                  "loo",
+                  "bathroom"
+                ],
+                "emoji": "🚽"
+              },
+              {
+                "id": "home-l3-2",
+                "thai": "สบู่",
+                "roman": "sà-bùu",
+                "en": "Soap",
+                "tone": "low",
+                "tones": [
+                  "low",
+                  "low"
+                ],
+                "emoji": "🧼"
+              },
+              {
+                "id": "home-l3-3",
+                "thai": "แปรงสีฟัน",
+                "roman": "prɛɛng-sǐi-fan",
+                "en": "Toothbrush",
+                "tone": "",
+                "tones": [
+                  "mid",
+                  "rising",
+                  "mid"
+                ],
+                "accept": [
+                  "toothbrush",
+                  "a toothbrush"
+                ],
+                "emoji": "🪥"
+              },
+              {
+                "id": "home-l3-4",
+                "thai": "จาน",
+                "roman": "jaan",
+                "en": "Plate",
+                "tone": "mid",
+                "accept": [
+                  "plate",
+                  "a plate"
+                ],
+                "emoji": "🍽️"
+              },
+              {
+                "id": "home-l3-5",
+                "thai": "ช้อน",
+                "roman": "chɔ́ɔn",
+                "en": "Spoon",
+                "tone": "high",
+                "accept": [
+                  "spoon",
+                  "a spoon"
+                ],
+                "emoji": "🥄"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "id": "shopping",
         "title": "Shopping & Money",
         "tagline": "Bargaining and paying like a local.",
@@ -1669,6 +3026,224 @@
                   "mid"
                 ],
                 "emoji": "🏨"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "outside",
+        "title": "Outside",
+        "tagline": "Look up, look round, watch it go.",
+        "extra": true,
+        "lessons": [
+          {
+            "id": "outside-l1",
+            "title": "Nature",
+            "words": [
+              {
+                "id": "outside-l1-0",
+                "thai": "พระอาทิตย์",
+                "roman": "phrá-aa-thít",
+                "en": "Sun",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "mid",
+                  "high"
+                ],
+                "accept": [
+                  "sun",
+                  "the sun"
+                ],
+                "emoji": "🌞"
+              },
+              {
+                "id": "outside-l1-1",
+                "thai": "พระจันทร์",
+                "roman": "phrá-jan",
+                "en": "Moon",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "mid"
+                ],
+                "accept": [
+                  "moon",
+                  "the moon"
+                ],
+                "emoji": "🌙"
+              },
+              {
+                "id": "outside-l1-2",
+                "thai": "ต้นไม้",
+                "roman": "tôn-máai",
+                "en": "Tree",
+                "tone": "",
+                "tones": [
+                  "falling",
+                  "high"
+                ],
+                "accept": [
+                  "tree",
+                  "a tree"
+                ],
+                "emoji": "🌳"
+              },
+              {
+                "id": "outside-l1-3",
+                "thai": "ดอกไม้",
+                "roman": "dɔ̀ɔk-máai",
+                "en": "Flower",
+                "tone": "",
+                "tones": [
+                  "low",
+                  "high"
+                ],
+                "accept": [
+                  "flower",
+                  "a flower"
+                ],
+                "emoji": "🌼"
+              },
+              {
+                "id": "outside-l1-4",
+                "thai": "รุ้ง",
+                "roman": "rúng",
+                "en": "Rainbow",
+                "tone": "high",
+                "accept": [
+                  "rainbow",
+                  "a rainbow"
+                ],
+                "emoji": "🌈"
+              },
+              {
+                "id": "outside-l1-5",
+                "thai": "ภูเขา",
+                "roman": "phuu-khǎo",
+                "en": "Mountain",
+                "tone": "",
+                "tones": [
+                  "mid",
+                  "rising"
+                ],
+                "accept": [
+                  "mountain",
+                  "a mountain"
+                ],
+                "emoji": "⛰️"
+              }
+            ]
+          },
+          {
+            "id": "outside-l2",
+            "title": "Things that go",
+            "words": [
+              {
+                "id": "outside-l2-0",
+                "thai": "จักรยาน",
+                "roman": "jàk-krà-yaan",
+                "en": "Bike",
+                "tone": "",
+                "tones": [
+                  "low",
+                  "low",
+                  "mid"
+                ],
+                "accept": [
+                  "bike",
+                  "a bike",
+                  "bicycle"
+                ],
+                "emoji": "🚲"
+              },
+              {
+                "id": "outside-l2-1",
+                "thai": "มอเตอร์ไซค์",
+                "roman": "mɔɔ-təə-sai",
+                "en": "Motorbike",
+                "tone": "mid",
+                "tones": [
+                  "mid",
+                  "mid",
+                  "mid"
+                ],
+                "accept": [
+                  "motorbike",
+                  "a motorbike",
+                  "motorcycle"
+                ],
+                "emoji": "🏍️"
+              },
+              {
+                "id": "outside-l2-2",
+                "thai": "ตุ๊กตุ๊ก",
+                "roman": "túk-túk",
+                "en": "Tuk-tuk",
+                "tone": "high",
+                "tones": [
+                  "high",
+                  "high"
+                ],
+                "accept": [
+                  "tuk-tuk",
+                  "a tuk-tuk",
+                  "tuk tuk"
+                ],
+                "emoji": "🛺"
+              },
+              {
+                "id": "outside-l2-3",
+                "thai": "รถดับเพลิง",
+                "roman": "rót-dàp-phləəng",
+                "en": "Fire engine",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "low",
+                  "mid"
+                ],
+                "accept": [
+                  "fire engine",
+                  "a fire engine",
+                  "fire truck"
+                ],
+                "emoji": "🚒"
+              },
+              {
+                "id": "outside-l2-4",
+                "thai": "เฮลิคอปเตอร์",
+                "roman": "hee-lí-khɔ́p-təə",
+                "en": "Helicopter",
+                "tone": "",
+                "tones": [
+                  "mid",
+                  "high",
+                  "high",
+                  "mid"
+                ],
+                "accept": [
+                  "helicopter",
+                  "a helicopter"
+                ],
+                "emoji": "🚁"
+              },
+              {
+                "id": "outside-l2-5",
+                "thai": "จรวด",
+                "roman": "jà-rùat",
+                "en": "Rocket",
+                "tone": "low",
+                "tones": [
+                  "low",
+                  "low"
+                ],
+                "accept": [
+                  "rocket",
+                  "a rocket"
+                ],
+                "emoji": "🚀"
               }
             ]
           }
@@ -2131,6 +3706,272 @@
                   "falling"
                 ],
                 "emoji": "💪"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "actions",
+        "title": "Doing Words",
+        "tagline": "Run, jump, laugh, hug.",
+        "extra": true,
+        "lessons": [
+          {
+            "id": "actions-l1",
+            "title": "On the move",
+            "words": [
+              {
+                "id": "actions-l1-0",
+                "thai": "วิ่ง",
+                "roman": "wîng",
+                "en": "Run",
+                "tone": "falling",
+                "accept": [
+                  "run",
+                  "to run"
+                ],
+                "emoji": "🏃"
+              },
+              {
+                "id": "actions-l1-1",
+                "thai": "เดิน",
+                "roman": "dəən",
+                "en": "Walk",
+                "tone": "mid",
+                "accept": [
+                  "walk",
+                  "to walk"
+                ],
+                "emoji": "🚶"
+              },
+              {
+                "id": "actions-l1-2",
+                "thai": "กระโดด",
+                "roman": "krà-dòot",
+                "en": "Jump",
+                "tone": "low",
+                "tones": [
+                  "low",
+                  "low"
+                ],
+                "accept": [
+                  "jump",
+                  "to jump"
+                ]
+              },
+              {
+                "id": "actions-l1-3",
+                "thai": "ว่ายน้ำ",
+                "roman": "wâai-náam",
+                "en": "Swim",
+                "tone": "",
+                "tones": [
+                  "falling",
+                  "high"
+                ],
+                "accept": [
+                  "swim",
+                  "to swim"
+                ],
+                "emoji": "🏊"
+              },
+              {
+                "id": "actions-l1-4",
+                "thai": "เต้น",
+                "roman": "tên",
+                "en": "Dance",
+                "tone": "falling",
+                "accept": [
+                  "dance",
+                  "to dance"
+                ],
+                "emoji": "💃"
+              },
+              {
+                "id": "actions-l1-5",
+                "thai": "ปีน",
+                "roman": "piin",
+                "en": "Climb",
+                "tone": "mid",
+                "accept": [
+                  "climb",
+                  "to climb"
+                ],
+                "emoji": "🧗"
+              }
+            ]
+          },
+          {
+            "id": "actions-l2",
+            "title": "Every day",
+            "words": [
+              {
+                "id": "actions-l2-0",
+                "thai": "กิน",
+                "roman": "kin",
+                "en": "Eat",
+                "tone": "mid",
+                "accept": [
+                  "eat",
+                  "to eat"
+                ],
+                "emoji": "🍴"
+              },
+              {
+                "id": "actions-l2-1",
+                "thai": "ดื่ม",
+                "roman": "dùem",
+                "en": "Drink",
+                "tone": "low",
+                "accept": [
+                  "drink",
+                  "to drink"
+                ],
+                "emoji": "🥤"
+              },
+              {
+                "id": "rtn-l1-5",
+                "thai": "นอน",
+                "roman": "nɔɔn",
+                "en": "Sleep",
+                "tone": "mid",
+                "emoji": "🛌"
+              },
+              {
+                "id": "actions-l2-3",
+                "thai": "เล่น",
+                "roman": "lên",
+                "en": "Play",
+                "tone": "falling",
+                "accept": [
+                  "play",
+                  "to play"
+                ],
+                "emoji": "🛝"
+              },
+              {
+                "id": "actions-l2-4",
+                "thai": "นั่ง",
+                "roman": "nâng",
+                "en": "Sit",
+                "tone": "falling",
+                "accept": [
+                  "sit",
+                  "to sit",
+                  "sit down",
+                  "to sit down"
+                ]
+              },
+              {
+                "id": "actions-l2-5",
+                "thai": "ดู",
+                "roman": "duu",
+                "en": "Look",
+                "tone": "mid",
+                "accept": [
+                  "look",
+                  "to look",
+                  "watch",
+                  "to watch"
+                ],
+                "emoji": "👀"
+              }
+            ]
+          },
+          {
+            "id": "actions-l3",
+            "title": "Songs, pictures & cuddles",
+            "words": [
+              {
+                "id": "actions-l3-0",
+                "thai": "ร้องเพลง",
+                "roman": "rɔ́ɔng-phleeng",
+                "en": "Sing",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "mid"
+                ],
+                "accept": [
+                  "sing",
+                  "to sing"
+                ],
+                "emoji": "🎤"
+              },
+              {
+                "id": "actions-l3-1",
+                "thai": "วาดรูป",
+                "roman": "wâat-rûup",
+                "en": "Draw",
+                "tone": "falling",
+                "tones": [
+                  "falling",
+                  "falling"
+                ],
+                "accept": [
+                  "draw",
+                  "to draw"
+                ],
+                "emoji": "🖍️"
+              },
+              {
+                "id": "actions-l3-2",
+                "thai": "อ่าน",
+                "roman": "àan",
+                "en": "Read",
+                "tone": "low",
+                "accept": [
+                  "read",
+                  "to read"
+                ],
+                "emoji": "📚"
+              },
+              {
+                "id": "actions-l3-3",
+                "thai": "หัวเราะ",
+                "roman": "hǔa-rɔ́",
+                "en": "Laugh",
+                "tone": "",
+                "tones": [
+                  "rising",
+                  "high"
+                ],
+                "accept": [
+                  "laugh",
+                  "to laugh"
+                ],
+                "emoji": "😂"
+              },
+              {
+                "id": "actions-l3-4",
+                "thai": "ร้องไห้",
+                "roman": "rɔ́ɔng-hâi",
+                "en": "Cry",
+                "tone": "",
+                "tones": [
+                  "high",
+                  "falling"
+                ],
+                "accept": [
+                  "cry",
+                  "to cry"
+                ],
+                "emoji": "😭",
+                "note": "ร้องไห้ is to cry and ร้องเพลง is to sing: both start with ร้อง."
+              },
+              {
+                "id": "actions-l3-5",
+                "thai": "กอด",
+                "roman": "kɔ̀ɔt",
+                "en": "Hug",
+                "tone": "low",
+                "accept": [
+                  "hug",
+                  "to hug",
+                  "cuddle"
+                ],
+                "emoji": "🤗"
               }
             ]
           }
