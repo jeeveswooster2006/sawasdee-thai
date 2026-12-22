@@ -148,6 +148,7 @@
     "title": "Animals",
     "tagline": "Pets, farm friends and a few wild ones.",
     "extra": true,
+    "art": "animals",
     "lessons": [
      {
       "id": "es-animals-l1",
@@ -772,6 +773,7 @@
     "title": "My Body",
     "tagline": "From your nose to your toes.",
     "extra": true,
+    "art": "body",
     "lessons": [
      {
       "id": "es-body-l1",
@@ -1136,6 +1138,7 @@
     "title": "Fruit, Dinner & Treats",
     "tagline": "More things worth asking for.",
     "extra": true,
+    "art": "yummy",
     "lessons": [
      {
       "id": "es-yummy-l1",
@@ -1432,6 +1435,7 @@
     "title": "Clothes",
     "tagline": "What to wear today.",
     "extra": true,
+    "art": "clothes",
     "lessons": [
      {
       "id": "es-clothes-l1",
@@ -1779,6 +1783,7 @@
     "title": "Toys & Home",
     "tagline": "Everything within reach at home.",
     "extra": true,
+    "art": "home",
     "lessons": [
      {
       "id": "es-home-l1",
@@ -2260,6 +2265,7 @@
     "title": "Outside",
     "tagline": "Look up, look round, watch it go.",
     "extra": true,
+    "art": "outside",
     "lessons": [
      {
       "id": "es-outside-l1",
@@ -2811,6 +2817,7 @@
     "title": "Doing Words",
     "tagline": "Run, jump, laugh, hug.",
     "extra": true,
+    "art": "actions",
     "lessons": [
      {
       "id": "es-actions-l1",
