@@ -1938,16 +1938,18 @@
                 "id": "clothes-l1-0",
                 "thai": "เสื้อ",
                 "roman": "sûea",
-                "en": "T-shirt",
+                "en": "Top",
                 "tone": "falling",
                 "accept": [
+                  "top",
+                  "a top",
                   "t-shirt",
                   "a t-shirt",
                   "tee shirt",
-                  "shirt",
-                  "top"
+                  "shirt"
                 ],
-                "emoji": "👕"
+                "emoji": "👕",
+                "note": "เสื้อ is anything you wear on your top half. A T-shirt is เสื้อยืด (sûea-yûet)."
               },
               {
                 "id": "clothes-l1-1",
@@ -2018,15 +2020,16 @@
                 "id": "clothes-l1-5",
                 "thai": "หมวก",
                 "roman": "mùak",
-                "en": "Cap",
+                "en": "Hat",
                 "tone": "low",
                 "accept": [
-                  "cap",
-                  "a cap",
                   "hat",
-                  "a hat"
+                  "a hat",
+                  "cap",
+                  "a cap"
                 ],
-                "emoji": "🧢"
+                "emoji": "🧢",
+                "note": "หมวก is any hat or cap."
               }
             ]
           },
