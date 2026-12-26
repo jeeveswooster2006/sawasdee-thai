@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Mitr;font-weight:600;src:url(mitr-latin-600-normal.woff2)}
+@font-face{font-family:Mitr;font-weight:500;src:url(mitr-latin-500-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+body{width:2560px;height:1440px;position:relative;overflow:hidden;font-family:Mitr;background:radial-gradient(ellipse 1500px 700px at 50% 50%,#fff 0%,#EEF5F0 75%)}
+/* seen on every device: x 506-2054, y 521-922 */
+h1{position:absolute;top:528px;width:100%;text-align:center;font-weight:600;font-size:64px;line-height:76px;color:#123B37}
+.cards{position:absolute;top:612px;left:0;right:0;display:flex;justify-content:center;gap:20px}
+.card{width:284px;height:242px;border-radius:26px;border:6px solid #F3E2B0;background-repeat:no-repeat;box-shadow:0 6px 14px rgba(18,59,55,.22);position:relative}
+.pill{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);background:#fff;color:#123B37;font-weight:600;font-size:27px;line-height:36px;padding:0 18px;border-radius:99px}
+.foot{position:absolute;top:864px;width:100%;text-align:center;font-weight:500;font-size:38px;line-height:48px;color:#9A5B00}
+.foot b{color:#007767;font-weight:600}
+.dots{position:absolute;left:0;right:0;display:flex;justify-content:space-between;padding:0 10px}.dots i{width:14px;height:14px;border-radius:50%}
+</style><div class="dots" style="top:470px"></div><h1>Learn a language together as a family</h1><div class="cards"></div>
+<div class="foot">Free · no ads · <b>nongchang.co.uk</b></div><div class="dots" style="top:956px"></div>
+<script>
+const M=[['nc','Thai',4,425,720],['co','French',30,495,720],['to','Spanish',30,460,720],['lu','Italian',40,560,720],['le','English',40,460,720]];
+for(const [f,n,x,y,w] of M){const s=272/w,e=document.createElement('div');e.className='card';e.style.backgroundImage=`url(${f}.png)`;e.style.backgroundSize=`${768*s}px ${1376*s}px`;e.style.backgroundPosition=`${-x*s}px ${-y*s}px`;e.innerHTML=`<span class="pill">${n}</span>`;document.querySelector('.cards').append(e)}
+const p=['#007767','#E0507A','#F2A024'];document.querySelectorAll('.dots').forEach(d=>{for(let i=0;i<106;i++){const e=document.createElement('i');e.style.background=p[i%3];d.append(e)}})
+</script>
